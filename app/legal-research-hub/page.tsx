@@ -27,7 +27,7 @@ const topics = [
     title: "Research Questions, Aims and Objectives",
     description:
       "Turn a research problem into clear questions, define the purpose of your study and establish achievable objectives.",
-    href: "/legal-research-hub/research-questions-aims-objectives",
+    href: "/legal-research-hub/research-questions-aims-and-objectives",
   },
   {
     number: "04",
@@ -41,7 +41,7 @@ const topics = [
     title: "Empirical and Socio-Legal Research",
     description:
       "Understand how legal research can examine the relationship between law, institutions and society through real-world evidence.",
-    href: "/legal-research-hub/empirical-socio-legal-research",
+    href: "/legal-research-hub/empirical-and-socio-legal-research",
   },
   {
     number: "06",
@@ -55,7 +55,7 @@ const topics = [
     title: "Finding and Evaluating Research Sources",
     description:
       "Discover reliable legal databases, academic literature, official publications and methods for evaluating source quality.",
-    href: "/legal-research-hub/finding-evaluating-sources",
+    href: "/legal-research-hub/finding-and-evaluating-research-sources",
   },
   {
     number: "08",
@@ -76,7 +76,7 @@ const topics = [
     title: "Writing a Legal Research Proposal",
     description:
       "Learn how to prepare a structured research proposal covering the problem, questions, objectives, literature and methodology.",
-    href: "/legal-research-hub/legal-research-proposal",
+    href: "/legal-research-hub/writing-a-legal-research-proposal",
   },
 ];
 
