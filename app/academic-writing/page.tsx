@@ -63,7 +63,7 @@ const foundations = [
     title: "Legal reasoning and analysis",
     description:
       "Move beyond describing the law to interpreting, applying and evaluating legal principles.",
-    href: "#analysis",
+    href: "/academic-writing/legal-reasoning-and-analysis",
   },
   {
     title: "Research and source integration",
@@ -260,7 +260,7 @@ export default function AcademicWritingPage() {
 
           <div className="mt-10 divide-y divide-white/15 border-y border-white/15">
             {foundations.map((item, index) => {
-              const isModule = index < 2;
+              const isModule = index < 3;
 
               return (
                 <div
