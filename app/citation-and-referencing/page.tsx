@@ -48,28 +48,28 @@ const topics = [
     title: "Footnotes and pinpoint references",
     description:
       "Use footnotes effectively and direct readers to the exact pages, paragraphs or provisions supporting your arguments.",
-    href: "/citation-and-referencing/footnotes-and-pinpoints",
+    href: "/citation-and-referencing/footnotes-and-pinpoint-references",
   },
   {
     number: "07",
     title: "Bibliographies and reference lists",
     description:
       "Organise and present the sources used in your academic legal work.",
-    href: "/citation-and-referencing/bibliographies",
+    href: "/citation-and-referencing/bibliographies-and-reference-lists",
   },
   {
     number: "08",
     title: "Academic integrity and plagiarism",
     description:
       "Learn responsible attribution, accurate paraphrasing and how to avoid plagiarism.",
-    href: "/citation-and-referencing/academic-integrity",
+    href: "/citation-and-referencing/academic-integrity-and-plagiarism",
   },
   {
     number: "09",
     title: "Practical citation exercises",
     description:
       "Apply citation rules to legal materials and practise identifying and correcting referencing errors.",
-    href: "/citation-and-referencing/practical-exercises",
+    href: "/citation-and-referencing/practical-citation-exercises",
   },
 ];
 
