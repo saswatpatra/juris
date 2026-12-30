@@ -57,7 +57,7 @@ const foundations = [
     title: "Structuring your work",
     description:
       "Organise introductions, arguments, sections and conclusions into a logical sequence.",
-    href: "#structuring",
+    href: "/academic-writing/structuring-your-work",
   },
   {
     title: "Legal reasoning and analysis",
@@ -259,34 +259,38 @@ export default function AcademicWritingPage() {
           </p>
 
           <div className="mt-10 divide-y divide-white/15 border-y border-white/15">
-            {foundations.map((item, index) => (
-              <div
-                key={item.title}
-                id={item.href.startsWith("#") ? item.href.slice(1) : undefined}
-                className="grid gap-3 py-6 md:grid-cols-[60px_1fr_1.2fr]"
-              >
-                <span className="text-sm text-[#c5aa76]">
-                  0{index + 1}
-                </span>
+            {foundations.map((item, index) => {
+              const isModule = index < 2;
 
-                <h3 className="font-serif text-xl">
-                  {index === 0 ? (
-                    <Link
-                      href={item.href}
-                      className="hover:text-[#c5aa76]"
-                    >
-                      {item.title} →
-                    </Link>
-                  ) : (
-                    item.title
-                  )}
-                </h3>
+              return (
+                <div
+                  key={item.title}
+                  id={item.href.startsWith("#") ? item.href.slice(1) : undefined}
+                  className="grid gap-3 py-6 md:grid-cols-[60px_1fr_1.2fr]"
+                >
+                  <span className="text-sm text-[#c5aa76]">
+                    0{index + 1}
+                  </span>
 
-                <p className="leading-7 text-[#d0d7d9]">
-                  {item.description}
-                </p>
-              </div>
-            ))}
+                  <h3 className="font-serif text-xl">
+                    {isModule ? (
+                      <Link
+                        href={item.href}
+                        className="hover:text-[#c5aa76]"
+                      >
+                        {item.title} →
+                      </Link>
+                    ) : (
+                      item.title
+                    )}
+                  </h3>
+
+                  <p className="leading-7 text-[#d0d7d9]">
+                    {item.description}
+                  </p>
+                </div>
+              );
+            })}
           </div>
         </div>
       </section>
