@@ -311,7 +311,7 @@ export default function Home() {
             trying to <em>do?</em>
           </h2>
           <p>
-            You don't always need to browse an entire subject. Sometimes you
+            You don&apos;t always need to browse an entire subject. Sometimes you
             just need to solve one specific problem.
           </p>
           <a className="text-link dark-link" href="#explore">
