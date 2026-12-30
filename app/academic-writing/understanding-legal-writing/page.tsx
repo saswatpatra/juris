@@ -250,8 +250,8 @@ export default function UnderstandingLegalWritingPage() {
                     Descriptive writing
                   </p>
                   <p className="mt-4 font-serif text-xl leading-8">
-                    "The judgment discussed the importance of protecting
-                    individual privacy."
+                    &quot;The judgment discussed the importance of protecting
+                    individual privacy.&quot;
                   </p>
                   <p className="mt-4 text-sm leading-7 text-[#53636d]">
                     This tells the reader what the judgment discussed, but
@@ -264,9 +264,9 @@ export default function UnderstandingLegalWritingPage() {
                     Analytical writing
                   </p>
                   <p className="mt-4 font-serif text-xl leading-8">
-                    "The judgment treats privacy as a substantive legal
+                    &quot;The judgment treats privacy as a substantive legal
                     interest, raising questions about how that interest
-                    should be balanced against competing public concerns."
+                    should be balanced against competing public concerns.&quot;
                   </p>
                   <p className="mt-4 text-sm leading-7 text-[#53636d]">
                     This goes further by identifying a legal implication
@@ -285,9 +285,9 @@ export default function UnderstandingLegalWritingPage() {
               <div className="mt-7 border-l-2 border-[#b69a65] pl-5">
                 <p className="font-semibold">A useful way to think about it</p>
                 <p className="mt-2 leading-7 text-[#53636d]">
-                  Description asks: "What does this source say?" Analysis
-                  asks: "What does it mean, why does it matter, and how
-                  convincing is it?"
+                  Description asks: &quot;What does this source say?&quot; Analysis
+                  asks: &quot;What does it mean, why does it matter, and how
+                  convincing is it?&quot;
                 </p>
               </div>
             </section>
@@ -317,7 +317,7 @@ export default function UnderstandingLegalWritingPage() {
                     Unsupported opinion
                   </p>
                   <p className="mt-3 leading-7">
-                    "I think this law is unfair and should be changed."
+                    &quot;I think this law is unfair and should be changed.&quot;
                   </p>
                 </div>
                 <div className="bg-[#ebe7dc] p-6">
@@ -325,11 +325,11 @@ export default function UnderstandingLegalWritingPage() {
                     Reasoned academic position
                   </p>
                   <p className="mt-3 leading-7">
-                    "The current approach may produce unequal outcomes in
+                    &quot;The current approach may produce unequal outcomes in
                     certain circumstances. This concern can be examined by
                     considering the statutory framework, its judicial
                     interpretation and the practical effects of its
-                    application."
+                    application.&quot;
                   </p>
                 </div>
               </div>
@@ -382,8 +382,8 @@ export default function UnderstandingLegalWritingPage() {
               </p>
 
               <blockquote className="mt-5 border-l-2 border-[#b69a65] bg-[#ebe7dc] p-6 font-serif text-xl leading-8">
-                "The court recognised the importance of freedom of speech
-                and discussed the restrictions that may apply to it."
+                &quot;The court recognised the importance of freedom of speech
+                and discussed the restrictions that may apply to it.&quot;
               </blockquote>
 
               <p className="mt-5 leading-7 text-[#53636d]">
@@ -394,7 +394,7 @@ export default function UnderstandingLegalWritingPage() {
                 <div className="border border-[#172b3a]/15 bg-[#fbf9f4] p-5">
                   <p className="font-semibold text-sm">Option A</p>
                   <p className="mt-2 text-sm leading-7 text-[#53636d]">
-                    Add more sentences repeating the court's discussion.
+                    Add more sentences repeating the court&apos;s discussion.
                   </p>
                 </div>
                 <div className="border border-[#172b3a]/15 bg-[#fbf9f4] p-5">
