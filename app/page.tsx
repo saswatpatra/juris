@@ -428,7 +428,7 @@ export default function Home() {
         <h2>
           The law is complex.
           <br />
-          <em>Your learning space shouldn't be.</em>
+          <em>Your learning space shouldn&apos;t be.</em>
         </h2>
         <a className="button-light" href="#explore">
           Find your way around <span>↗</span>
