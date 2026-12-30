@@ -13,7 +13,6 @@ const writingFormats = [
     title: "Legal Essays",
     description:
       "Understand essay questions, develop a position, construct arguments and write coherent legal analysis.",
-    level: "Beginner",
     topics: ["Understanding essay questions", "Planning an essay", "Building arguments"],
     href: "/academic-writing/legal-essays",
   },
@@ -22,7 +21,6 @@ const writingFormats = [
     title: "Research Papers",
     description:
       "Learn how to identify a research problem, develop research questions and produce structured academic research.",
-    level: "Intermediate",
     topics: ["Choosing a research topic", "Research questions", "Methodology and structure"],
     href: "/academic-writing/research-papers",
   },
@@ -31,7 +29,6 @@ const writingFormats = [
     title: "Case Comments",
     description:
       "Examine judicial decisions, understand their reasoning and critically evaluate their legal significance.",
-    level: "Intermediate",
     topics: ["Understanding judgments", "Ratio and obiter", "Critical case analysis"],
     href: "/academic-writing/case-comments",
   },
@@ -40,7 +37,6 @@ const writingFormats = [
     title: "Literature Reviews",
     description:
       "Review existing academic discussions, identify different perspectives and recognise gaps in research.",
-    level: "Advanced",
     topics: ["Finding academic literature", "Comparing viewpoints", "Identifying research gaps"],
     href: "/academic-writing/literature-reviews",
   },
@@ -213,14 +209,9 @@ export default function AcademicWritingPage() {
               key={format.number}
               className="border border-[#172b3a]/15 bg-[#fbf9f4] p-7"
             >
-              <div className="flex items-center justify-between">
-                <span className="font-serif text-3xl text-[#b69a65]">
-                  {format.number}
-                </span>
-                <span className="text-xs uppercase tracking-wider text-[#64727a]">
-                  {format.level}
-                </span>
-              </div>
+              <span className="font-serif text-3xl text-[#b69a65]">
+                {format.number}
+              </span>
 
               <h3 className="mt-5 font-serif text-2xl">{format.title}</h3>
               <p className="mt-3 leading-7 text-[#53636d]">
