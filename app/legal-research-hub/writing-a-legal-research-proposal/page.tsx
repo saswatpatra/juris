@@ -431,7 +431,7 @@ export default function WritingALegalResearchProposalPage() {
                 <li>A reasoned explanation of the proposed research contribution.</li>
               </ul>
               <p className="mt-5">
-                A proposal's literature review is usually preliminary. It
+                A proposal&apos;s literature review is usually preliminary. It
                 develops as the researcher discovers additional material.
                 Claims that a topic has never been researched should be
                 avoided unless a sufficiently systematic search supports
