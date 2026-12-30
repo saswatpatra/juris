@@ -51,7 +51,7 @@ const foundations = [
     title: "Understanding legal writing",
     description:
       "Learn what distinguishes legal academic writing from general academic and descriptive writing.",
-    href: "#understanding",
+    href: "/academic-writing/understanding-legal-writing",
   },
   {
     title: "Structuring your work",
@@ -262,13 +262,26 @@ export default function AcademicWritingPage() {
             {foundations.map((item, index) => (
               <div
                 key={item.title}
-                id={item.href.replace("#", "")}
+                id={item.href.startsWith("#") ? item.href.slice(1) : undefined}
                 className="grid gap-3 py-6 md:grid-cols-[60px_1fr_1.2fr]"
               >
                 <span className="text-sm text-[#c5aa76]">
                   0{index + 1}
                 </span>
-                <h3 className="font-serif text-xl">{item.title}</h3>
+
+                <h3 className="font-serif text-xl">
+                  {index === 0 ? (
+                    <Link
+                      href={item.href}
+                      className="hover:text-[#c5aa76]"
+                    >
+                      {item.title} →
+                    </Link>
+                  ) : (
+                    item.title
+                  )}
+                </h3>
+
                 <p className="leading-7 text-[#d0d7d9]">
                   {item.description}
                 </p>
