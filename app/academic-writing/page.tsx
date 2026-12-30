@@ -15,7 +15,7 @@ const writingFormats = [
       "Understand essay questions, develop a position, construct arguments and write coherent legal analysis.",
     level: "Beginner",
     topics: ["Understanding essay questions", "Planning an essay", "Building arguments"],
-    href: "#legal-essays",
+    href: "/academic-writing/legal-essays",
   },
   {
     number: "02",
@@ -24,7 +24,7 @@ const writingFormats = [
       "Learn how to identify a research problem, develop research questions and produce structured academic research.",
     level: "Intermediate",
     topics: ["Choosing a research topic", "Research questions", "Methodology and structure"],
-    href: "#research-papers",
+    href: "/academic-writing/research-papers",
   },
   {
     number: "03",
@@ -33,7 +33,7 @@ const writingFormats = [
       "Examine judicial decisions, understand their reasoning and critically evaluate their legal significance.",
     level: "Intermediate",
     topics: ["Understanding judgments", "Ratio and obiter", "Critical case analysis"],
-    href: "#case-comments",
+    href: "/academic-writing/case-comments",
   },
   {
     number: "04",
@@ -42,7 +42,7 @@ const writingFormats = [
       "Review existing academic discussions, identify different perspectives and recognise gaps in research.",
     level: "Advanced",
     topics: ["Finding academic literature", "Comparing viewpoints", "Identifying research gaps"],
-    href: "#literature-reviews",
+    href: "/academic-writing/literature-reviews",
   },
 ];
 
@@ -233,12 +233,12 @@ export default function AcademicWritingPage() {
                 ))}
               </ul>
 
-              <a
+              <Link
                 href={format.href}
                 className="mt-6 inline-block border-b border-[#9b8050] pb-1 text-sm font-semibold hover:text-[#9b8050]"
               >
                 Explore this format →
-              </a>
+              </Link>
             </article>
           ))}
         </div>
