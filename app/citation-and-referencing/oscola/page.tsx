@@ -53,9 +53,15 @@ export default function OSCOLAPage() {
             JurisGuide<span className="text-[#b69a65]">.</span>
           </Link>
           <nav className="hidden items-center gap-8 text-sm text-[#172b3a]/70 md:flex">
-            <Link href="/academic-writing" className="hover:text-[#b69a65]">Academic Writing</Link>
-            <Link href="/citation-and-referencing" className="text-[#172b3a]">Citation & Referencing</Link>
-            <Link href="/" className="hover:text-[#b69a65]">Home</Link>
+            <Link href="/academic-writing" className="hover:text-[#b69a65]">
+              Academic Writing
+            </Link>
+            <Link href="/citation-and-referencing" className="text-[#172b3a]">
+              Citation & Referencing
+            </Link>
+            <Link href="/" className="hover:text-[#b69a65]">
+              Home
+            </Link>
           </nav>
         </div>
       </header>
@@ -64,7 +70,9 @@ export default function OSCOLAPage() {
         <div className="mb-8 text-sm text-[#172b3a]/55">
           <Link href="/" className="hover:text-[#b69a65]">Home</Link>
           <span className="mx-2">/</span>
-          <Link href="/citation-and-referencing" className="hover:text-[#b69a65]">Citation & Referencing</Link>
+          <Link href="/citation-and-referencing" className="hover:text-[#b69a65]">
+            Citation & Referencing
+          </Link>
           <span className="mx-2">/</span>
           <span className="text-[#172b3a]">OSCOLA Referencing</span>
         </div>
@@ -109,7 +117,9 @@ export default function OSCOLAPage() {
 
           <article className="max-w-3xl space-y-14">
             <section id="introduction" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">01 · Introduction</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                01 · Introduction
+              </p>
               <h2 className="font-serif text-3xl">Understanding OSCOLA</h2>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
                 OSCOLA stands for the Oxford University Standard for the
@@ -134,7 +144,9 @@ export default function OSCOLAPage() {
             </section>
 
             <section id="principles" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">02 · Core principles</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                02 · Core principles
+              </p>
               <h2 className="font-serif text-3xl">Core principles of OSCOLA</h2>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
                 OSCOLA is designed to make legal references clear and easy
@@ -150,7 +162,9 @@ export default function OSCOLAPage() {
             </section>
 
             <section id="footnotes" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">03 · Footnotes</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                03 · Footnotes
+              </p>
               <h2 className="font-serif text-3xl">Understanding footnotes</h2>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
                 In OSCOLA, a footnote marker is placed in the main text,
@@ -158,7 +172,9 @@ export default function OSCOLAPage() {
                 citation appears at the bottom of the page.
               </p>
               <div className="mt-6 border border-[#172b3a]/15 bg-[#fbf9f4] p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">Illustrative example</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">
+                  Illustrative example
+                </p>
                 <p className="mt-3 font-serif text-lg leading-8">
                   The rule of law is a fundamental principle of the
                   constitutional order.<sup>1</sup>
@@ -178,7 +194,9 @@ export default function OSCOLAPage() {
             </section>
 
             <section id="cases" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">04 · Cases</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                04 · Cases
+              </p>
               <h2 className="font-serif text-3xl">Citing cases</h2>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
                 Case citations identify judicial decisions. In OSCOLA,
@@ -186,7 +204,9 @@ export default function OSCOLAPage() {
                 whether the case has a neutral citation.
               </p>
               <div className="mt-6 border border-[#172b3a]/15 bg-[#fbf9f4] p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">Example: UK case</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">
+                  Example: UK case
+                </p>
                 <p className="mt-3 font-serif text-lg">Donoghue v Stevenson</p>
                 <p className="mt-2 text-sm text-[#172b3a]/70">[1932] AC 562 (HL)</p>
                 <p className="mt-4 text-sm leading-7 text-[#172b3a]/65">
@@ -203,7 +223,9 @@ export default function OSCOLAPage() {
             </section>
 
             <section id="legislation" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">05 · Legislation</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                05 · Legislation
+              </p>
               <h2 className="font-serif text-3xl">Citing legislation</h2>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
                 Legislation is generally cited by its short title and year.
@@ -211,7 +233,9 @@ export default function OSCOLAPage() {
                 to a particular provision.
               </p>
               <div className="mt-6 border border-[#172b3a]/15 bg-[#fbf9f4] p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">Examples</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">
+                  Examples
+                </p>
                 <ul className="mt-4 space-y-4 text-sm leading-7 text-[#172b3a]/75">
                   <li><strong>Human Rights Act 1998</strong></li>
                   <li><strong>Equality Act 2010, s 13</strong></li>
@@ -221,20 +245,24 @@ export default function OSCOLAPage() {
               <p className="mt-5 leading-8 text-[#172b3a]/75">
                 In OSCOLA, abbreviations such as s for section and ss for
                 sections are used in relevant contexts. Do not assume that
-                the same abbreviation rules apply to every jurisdiction's
+                the same abbreviation rules apply to every jurisdiction&apos;s
                 legislation.
               </p>
             </section>
 
             <section id="books" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">06 · Books</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                06 · Books
+              </p>
               <h2 className="font-serif text-3xl">Citing books and chapters</h2>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
-                A book citation generally includes the author's name,
+                A book citation generally includes the author&apos;s name,
                 italicised title, edition where relevant, publisher and year.
               </p>
               <div className="mt-6 border border-[#172b3a]/15 bg-[#fbf9f4] p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">Example</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">
+                  Example
+                </p>
                 <p className="mt-3 text-sm leading-7 text-[#172b3a]/75">
                   HLA Hart, <em>The Concept of Law</em> (3rd edn,
                   Oxford University Press 2012).
@@ -248,17 +276,21 @@ export default function OSCOLAPage() {
             </section>
 
             <section id="articles" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">07 · Journal articles</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                07 · Journal articles
+              </p>
               <h2 className="font-serif text-3xl">Citing journal articles</h2>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
-                Journal article citations generally include the author's
+                Journal article citations generally include the author&apos;s
                 name, article title in single quotation marks, year,
                 volume or issue information, journal title and first page.
               </p>
               <div className="mt-6 border border-[#172b3a]/15 bg-[#fbf9f4] p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">Illustrative format</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">
+                  Illustrative format
+                </p>
                 <p className="mt-3 text-sm leading-7 text-[#172b3a]/75">
-                  Author Name, 'Title of the Article' (Year) Volume
+                  Author Name, &apos;Title of the Article&apos; (Year) Volume
                   Journal Name First Page.
                 </p>
                 <p className="mt-4 text-xs leading-6 text-[#172b3a]/55">
@@ -274,7 +306,9 @@ export default function OSCOLAPage() {
             </section>
 
             <section id="pinpoints" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">08 · Pinpoint references</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                08 · Pinpoint references
+              </p>
               <h2 className="font-serif text-3xl">Pinpoint references</h2>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
                 A pinpoint reference directs the reader to the precise
@@ -282,11 +316,19 @@ export default function OSCOLAPage() {
                 after the main citation.
               </p>
               <div className="mt-6 border border-[#172b3a]/15 bg-[#fbf9f4] p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">Examples</p>
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#a18450]">
+                  Examples
+                </p>
                 <ul className="mt-4 space-y-4 text-sm leading-7 text-[#172b3a]/75">
-                  <li><strong>Book:</strong> Tom Bingham, <em>The Rule of Law</em> (Allen Lane 2010) 45.</li>
-                  <li><strong>Case:</strong> Donoghue v Stevenson [1932] AC 562 (HL) 580.</li>
-                  <li><strong>Paragraph:</strong> A case citation followed by a pinpoint such as [25], where the judgment uses numbered paragraphs.</li>
+                  <li>
+                    <strong>Book:</strong> Tom Bingham, <em>The Rule of Law</em> (Allen Lane 2010) 45.
+                  </li>
+                  <li>
+                    <strong>Case:</strong> Donoghue v Stevenson [1932] AC 562 (HL) 580.
+                  </li>
+                  <li>
+                    <strong>Paragraph:</strong> A case citation followed by a pinpoint such as [25], where the judgment uses numbered paragraphs.
+                  </li>
                 </ul>
               </div>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
@@ -296,7 +338,9 @@ export default function OSCOLAPage() {
             </section>
 
             <section id="bibliography" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">09 · Bibliographies</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                09 · Bibliographies
+              </p>
               <h2 className="font-serif text-3xl">Bibliographies and tables of authorities</h2>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
                 OSCOLA distinguishes between primary legal authorities
@@ -317,7 +361,9 @@ export default function OSCOLAPage() {
             </section>
 
             <section id="mistakes" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">10 · Common mistakes</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                10 · Common mistakes
+              </p>
               <h2 className="font-serif text-3xl">Common OSCOLA mistakes</h2>
               <div className="mt-6 space-y-4">
                 {[
@@ -330,14 +376,18 @@ export default function OSCOLAPage() {
                 ].map(([title, description]) => (
                   <div key={title} className="border-b border-[#172b3a]/10 pb-4">
                     <h3 className="font-semibold">{title}</h3>
-                    <p className="mt-2 text-sm leading-7 text-[#172b3a]/65">{description}</p>
+                    <p className="mt-2 text-sm leading-7 text-[#172b3a]/65">
+                      {description}
+                    </p>
                   </div>
                 ))}
               </div>
             </section>
 
             <section id="assessment" className="scroll-mt-8">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">11 · Check your understanding</p>
+              <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                11 · Check your understanding
+              </p>
               <h2 className="font-serif text-3xl">Test your understanding</h2>
               <p className="mt-4 leading-7 text-[#172b3a]/70">
                 Try answering each question before revealing the explanation.
@@ -359,7 +409,9 @@ export default function OSCOLAPage() {
             </section>
 
             <section className="border-y border-[#172b3a]/15 py-8">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">Official guidance</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                Official guidance
+              </p>
               <h2 className="mt-3 font-serif text-2xl">Consult the OSCOLA guide</h2>
               <p className="mt-4 text-sm leading-7 text-[#172b3a]/70">
                 The official OSCOLA guide should be your primary reference
@@ -377,7 +429,9 @@ export default function OSCOLAPage() {
             </section>
 
             <section className="border border-[#b69a65]/40 bg-[#eee9dd] p-6">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">Editorial note</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#a18450]">
+                Editorial note
+              </p>
               <p className="mt-3 text-sm leading-7 text-[#172b3a]/70">
                 This is an introductory educational resource. OSCOLA rules
                 can be edition-specific and should be checked against the
@@ -388,10 +442,16 @@ export default function OSCOLAPage() {
             </section>
 
             <div className="flex flex-col justify-between gap-5 border-t border-[#172b3a]/15 pt-8 sm:flex-row">
-              <Link href="/citation-and-referencing/indian-citation-practices" className="text-sm text-[#172b3a]/65 hover:text-[#a18450]">
+              <Link
+                href="/citation-and-referencing/indian-citation-practices"
+                className="text-sm text-[#172b3a]/65 hover:text-[#a18450]"
+              >
                 ← Previous: Indian Legal Citation Practices
               </Link>
-              <Link href="/citation-and-referencing/bluebook" className="text-sm font-semibold text-[#8b7042] hover:text-[#172b3a]">
+              <Link
+                href="/citation-and-referencing/bluebook"
+                className="text-sm font-semibold text-[#8b7042] hover:text-[#172b3a]"
+              >
                 Next: Bluebook Citation →
               </Link>
             </div>
