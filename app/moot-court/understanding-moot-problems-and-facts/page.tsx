@@ -1,12 +1,9 @@
+
+"use client";
+
 /* eslint-disable react/no-unescaped-entities */
 import React from "react";
 import Link from "next/link";
-
-export const metadata = {
-  title: "Understanding Moot Problems and Facts | JurisGuide",
-  description:
-    "Learn how to read moot propositions, identify parties, classify material facts, build timelines and understand factual disputes before legal research.",
-};
 
 const contents = [
   ["01", "What is a moot proposition?", "what-is-a-moot-proposition"],
@@ -91,7 +88,10 @@ export default function UnderstandingMootProblemsPage() {
     <main className="min-h-screen bg-[#f6f3eb] text-[#172b3a]">
       <div className="border-b border-[#172b3a]/10">
         <div className="mx-auto max-w-7xl px-6 py-5 md:px-10">
-          <Link href="/" className="text-sm text-[#172b3a]/60 hover:text-[#b69a65]">
+          <Link
+            href="/"
+            className="text-sm text-[#172b3a]/60 hover:text-[#b69a65]"
+          >
             JurisGuide
           </Link>
           <span className="mx-3 text-[#b69a65]">/</span>
@@ -102,7 +102,9 @@ export default function UnderstandingMootProblemsPage() {
             Moot Court
           </Link>
           <span className="mx-3 text-[#b69a65]">/</span>
-          <span className="text-sm">Understanding Moot Problems and Facts</span>
+          <span className="text-sm">
+            Understanding Moot Problems and Facts
+          </span>
         </div>
       </div>
 
@@ -120,9 +122,15 @@ export default function UnderstandingMootProblemsPage() {
             before beginning legal research.
           </p>
           <div className="mt-10 flex flex-wrap gap-3 text-xs text-[#f6f3eb]/65">
-            <span className="border border-[#f6f3eb]/20 px-4 py-2">12 learning sections</span>
-            <span className="border border-[#f6f3eb]/20 px-4 py-2">Practical example</span>
-            <span className="border border-[#f6f3eb]/20 px-4 py-2">Knowledge check</span>
+            <span className="border border-[#f6f3eb]/20 px-4 py-2">
+              12 learning sections
+            </span>
+            <span className="border border-[#f6f3eb]/20 px-4 py-2">
+              Practical example
+            </span>
+            <span className="border border-[#f6f3eb]/20 px-4 py-2">
+              Knowledge check
+            </span>
           </div>
         </div>
       </section>
@@ -177,7 +185,9 @@ export default function UnderstandingMootProblemsPage() {
               </p>
             </div>
 
-            <h3 className="mt-7 font-serif text-xl">What does a proposition usually contain?</h3>
+            <h3 className="mt-7 font-serif text-xl">
+              What does a proposition usually contain?
+            </h3>
             <div className="my-6 grid gap-4 sm:grid-cols-2">
               {[
                 ["Background", "The general circumstances and context of the dispute."],
@@ -187,9 +197,14 @@ export default function UnderstandingMootProblemsPage() {
                 ["Procedural history", "Earlier proceedings, decisions, appeals or other procedural developments."],
                 ["Questions or issues", "The legal questions that participants may be required to address."],
               ].map(([title, description]) => (
-                <div key={title} className="border border-[#172b3a]/10 bg-[#fbf9f4] p-5">
+                <div
+                  key={title}
+                  className="border border-[#172b3a]/10 bg-[#fbf9f4] p-5"
+                >
                   <h3 className="font-serif text-lg">{title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-[#172b3a]/65">{description}</p>
+                  <p className="mt-2 text-sm leading-6 text-[#172b3a]/65">
+                    {description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -223,11 +238,15 @@ export default function UnderstandingMootProblemsPage() {
                     <span className="flex h-10 w-10 items-center justify-center bg-[#172b3a] font-serif text-sm text-[#c9ad78]">
                       0{index + 1}
                     </span>
-                    {index !== 3 && <span className="my-1 min-h-8 w-px bg-[#b69a65]/50" />}
+                    {index !== 3 && (
+                      <span className="my-1 min-h-8 w-px bg-[#b69a65]/50" />
+                    )}
                   </div>
                   <div className="pb-3">
                     <h3 className="font-serif text-xl">{title}</h3>
-                    <p className="mt-2 text-sm leading-7 text-[#172b3a]/65">{description}</p>
+                    <p className="mt-2 text-sm leading-7 text-[#172b3a]/65">
+                      {description}
+                    </p>
                   </div>
                 </div>
               ))}
@@ -245,18 +264,23 @@ export default function UnderstandingMootProblemsPage() {
 
           <section id="identifying-parties" className="scroll-mt-8">
             <SectionLabel number="03" />
-            <h2 className="section-heading">Identifying parties and their positions</h2>
+            <h2 className="section-heading">
+              Identifying parties and their positions
+            </h2>
             <p className="body-copy">
               Before analysing the law, understand who is involved in the
               dispute. Identify each party, their role and the outcome they
               are seeking.
             </p>
+
             <div className="my-7 grid gap-4 sm:grid-cols-2">
               <div className="border border-[#172b3a]/10 bg-[#fbf9f4] p-6">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a48750]">
                   Claimant or appellant
                 </p>
-                <h3 className="mt-3 font-serif text-2xl">The challenging party</h3>
+                <h3 className="mt-3 font-serif text-2xl">
+                  The challenging party
+                </h3>
                 <p className="mt-3 text-sm leading-7 text-[#172b3a]/65">
                   This party brings a claim, appeal or challenge and generally
                   seeks a particular form of relief from the relevant court
@@ -267,20 +291,26 @@ export default function UnderstandingMootProblemsPage() {
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a48750]">
                   Respondent
                 </p>
-                <h3 className="mt-3 font-serif text-2xl">The opposing party</h3>
+                <h3 className="mt-3 font-serif text-2xl">
+                  The opposing party
+                </h3>
                 <p className="mt-3 text-sm leading-7 text-[#172b3a]/65">
                   This party responds to the challenge and generally seeks
                   to defend the decision, action or position being questioned.
                 </p>
               </div>
             </div>
+
             <p className="body-copy">
               The terminology depends on the type of proceeding. A problem
               may refer to a petitioner and respondent, plaintiff and
               defendant, appellant and respondent, or applicant and authority.
               Do not assume that the same labels apply in every moot.
             </p>
-            <h3 className="mt-7 font-serif text-xl">Prepare a party identification table</h3>
+
+            <h3 className="mt-7 font-serif text-xl">
+              Prepare a party identification table
+            </h3>
             <div className="my-6 overflow-x-auto">
               <table className="w-full border-collapse text-left text-sm">
                 <thead>
@@ -356,13 +386,16 @@ export default function UnderstandingMootProblemsPage() {
 
           <section id="relevant-and-irrelevant-facts" className="scroll-mt-8">
             <SectionLabel number="05" />
-            <h2 className="section-heading">Distinguishing relevant and irrelevant facts</h2>
+            <h2 className="section-heading">
+              Distinguishing relevant and irrelevant facts
+            </h2>
             <p className="body-copy">
               A proposition may contain many details. Some directly affect
               the legal dispute, while others provide background or context.
               Learning to distinguish them prevents unnecessary research
               and weak arguments.
             </p>
+
             <div className="my-7 overflow-x-auto">
               <table className="w-full border-collapse text-left text-sm">
                 <thead>
@@ -388,6 +421,7 @@ export default function UnderstandingMootProblemsPage() {
                 </tbody>
               </table>
             </div>
+
             <p className="body-copy">
               Be careful when calling something irrelevant. A detail that
               initially appears unimportant may become significant after
@@ -430,7 +464,10 @@ export default function UnderstandingMootProblemsPage() {
                     ["25 March", "University rejects the application.", "The decision being challenged."],
                     ["30 March", "Student files a formal representation.", "May affect procedural history and available remedies."],
                   ].map(([date, event, significance]) => (
-                    <tr key={date + event} className="border-b border-[#172b3a]/10">
+                    <tr
+                      key={date + event}
+                      className="border-b border-[#172b3a]/10"
+                    >
                       <td className="p-4 font-semibold whitespace-nowrap">{date}</td>
                       <td className="p-4 text-[#172b3a]/70">{event}</td>
                       <td className="p-4 text-[#172b3a]/70">{significance}</td>
@@ -445,7 +482,9 @@ export default function UnderstandingMootProblemsPage() {
               demonstrate how events can be organised.
             </p>
 
-            <h3 className="mt-7 font-serif text-xl">What should a useful chronology include?</h3>
+            <h3 className="mt-7 font-serif text-xl">
+              What should a useful chronology include?
+            </h3>
             <ul className="my-5 space-y-3">
               {[
                 "Dates and times where provided.",
@@ -454,9 +493,14 @@ export default function UnderstandingMootProblemsPage() {
                 "Applications, objections, appeals or other proceedings.",
                 "Events that may affect rights, obligations or procedural requirements.",
               ].map((item) => (
-                <li key={item} className="flex gap-3 border-b border-[#172b3a]/10 pb-3">
+                <li
+                  key={item}
+                  className="flex gap-3 border-b border-[#172b3a]/10 pb-3"
+                >
                   <span className="text-[#b69a65]">◆</span>
-                  <span className="text-sm leading-6 text-[#172b3a]/70">{item}</span>
+                  <span className="text-sm leading-6 text-[#172b3a]/70">
+                    {item}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -464,12 +508,15 @@ export default function UnderstandingMootProblemsPage() {
 
           <section id="disputed-and-undisputed-facts" className="scroll-mt-8">
             <SectionLabel number="07" />
-            <h2 className="section-heading">Identifying disputed and undisputed facts</h2>
+            <h2 className="section-heading">
+              Identifying disputed and undisputed facts
+            </h2>
             <p className="body-copy">
               Not every fact in a legal dispute is necessarily contested.
               Some facts may be accepted by both sides, while others may
               form the basis of disagreement.
             </p>
+
             <div className="my-7 grid gap-4 sm:grid-cols-2">
               <div className="border border-[#172b3a]/10 bg-[#fbf9f4] p-6">
                 <h3 className="font-serif text-xl">Undisputed facts</h3>
@@ -496,12 +543,14 @@ export default function UnderstandingMootProblemsPage() {
                 </p>
               </div>
             </div>
+
             <p className="body-copy">
               In a moot competition, participants generally work with the
               facts and procedural assumptions established by the proposition
               and the rules. They should not treat every disagreement as an
               opportunity to introduce new evidence or rewrite the record.
             </p>
+
             <div className="bg-[#eae5d9] p-6">
               <p className="font-semibold">Important distinction</p>
               <p className="mt-2 text-sm leading-7 text-[#172b3a]/70">
@@ -515,7 +564,9 @@ export default function UnderstandingMootProblemsPage() {
 
           <section id="assumptions-and-missing-information" className="scroll-mt-8">
             <SectionLabel number="08" />
-            <h2 className="section-heading">Recognising assumptions and missing information</h2>
+            <h2 className="section-heading">
+              Recognising assumptions and missing information
+            </h2>
             <p className="body-copy">
               Moot propositions do not always provide every detail a
               participant might want. Some facts may be deliberately omitted
@@ -536,14 +587,21 @@ export default function UnderstandingMootProblemsPage() {
                 ["Missing information", "Details that the proposition does not establish and that may affect the analysis."],
                 ["Unsupported assumptions", "Facts introduced by participants without support from the proposition or rules."],
               ].map(([title, description]) => (
-                <div key={title} className="border-b border-[#172b3a]/10 pb-4">
+                <div
+                  key={title}
+                  className="border-b border-[#172b3a]/10 pb-4"
+                >
                   <h3 className="font-serif text-lg">{title}</h3>
-                  <p className="mt-2 text-sm leading-7 text-[#172b3a]/65">{description}</p>
+                  <p className="mt-2 text-sm leading-7 text-[#172b3a]/65">
+                    {description}
+                  </p>
                 </div>
               ))}
             </div>
 
-            <h3 className="mt-7 font-serif text-xl">How should you handle missing information?</h3>
+            <h3 className="mt-7 font-serif text-xl">
+              How should you handle missing information?
+            </h3>
             <ol className="my-5 list-decimal space-y-3 pl-5 text-sm leading-7 text-[#172b3a]/70">
               <li>Identify exactly which information is missing.</li>
               <li>Determine whether that information is relevant to a legal issue.</li>
@@ -591,7 +649,9 @@ export default function UnderstandingMootProblemsPage() {
               </table>
             </div>
 
-            <h3 className="mt-7 font-serif text-xl">A useful method for framing issues</h3>
+            <h3 className="mt-7 font-serif text-xl">
+              A useful method for framing issues
+            </h3>
             <div className="my-6 border-l-2 border-[#b69a65] bg-[#fbf9f4] p-6">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a48750]">
                 Issue-framing structure
@@ -612,7 +672,9 @@ export default function UnderstandingMootProblemsPage() {
 
           <section id="practical-example" className="scroll-mt-8">
             <SectionLabel number="10" />
-            <h2 className="section-heading">Practical example: analysing a moot problem</h2>
+            <h2 className="section-heading">
+              Practical example: analysing a moot problem
+            </h2>
             <p className="body-copy">
               Consider the following fictional problem. The objective is to
               organise its facts before attempting to research the law.
@@ -622,7 +684,9 @@ export default function UnderstandingMootProblemsPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a48750]">
                 Illustrative moot proposition
               </p>
-              <h3 className="mt-4 font-serif text-2xl">The Scholarship Decision</h3>
+              <h3 className="mt-4 font-serif text-2xl">
+                The Scholarship Decision
+              </h3>
               <p className="mt-4 text-sm leading-7 text-[#172b3a]/70">
                 A public university introduces a scholarship programme for
                 students from economically disadvantaged backgrounds. The
@@ -649,7 +713,9 @@ export default function UnderstandingMootProblemsPage() {
               <li>Respondent: the public university that rejected the application.</li>
             </ul>
 
-            <h3 className="mt-7 font-serif text-xl">Step 2: Extract the material facts</h3>
+            <h3 className="mt-7 font-serif text-xl">
+              Step 2: Extract the material facts
+            </h3>
             <ul className="my-4 list-disc space-y-2 pl-5 text-sm leading-7 text-[#172b3a]/70">
               <li>The university established a scholarship programme.</li>
               <li>The rules prescribed a submission deadline.</li>
@@ -659,7 +725,9 @@ export default function UnderstandingMootProblemsPage() {
               <li>The applicant challenged the rejection.</li>
             </ul>
 
-            <h3 className="mt-7 font-serif text-xl">Step 3: Identify the factual dispute</h3>
+            <h3 className="mt-7 font-serif text-xl">
+              Step 3: Identify the factual dispute
+            </h3>
             <p className="body-copy">
               The central factual disagreement concerns whether the online
               portal was inaccessible and whether that circumstance explains
@@ -667,14 +735,18 @@ export default function UnderstandingMootProblemsPage() {
               technical detail, so participants should not invent them.
             </p>
 
-            <h3 className="mt-7 font-serif text-xl">Step 4: Frame possible legal issues</h3>
+            <h3 className="mt-7 font-serif text-xl">
+              Step 4: Frame possible legal issues
+            </h3>
             <ol className="my-4 list-decimal space-y-2 pl-5 text-sm leading-7 text-[#172b3a]/70">
               <li>Whether the university applied its scholarship deadline policy consistently with applicable legal requirements.</li>
               <li>Whether the alleged technical failure has legal significance in assessing the rejection.</li>
               <li>Whether the applicant is entitled to any remedy under the applicable rules and law.</li>
             </ol>
 
-            <h3 className="mt-7 font-serif text-xl">Step 5: Identify what requires research</h3>
+            <h3 className="mt-7 font-serif text-xl">
+              Step 5: Identify what requires research
+            </h3>
             <ul className="my-4 list-disc space-y-2 pl-5 text-sm leading-7 text-[#172b3a]/70">
               <li>The university's legal authority and scholarship regulations.</li>
               <li>Any applicable rules governing deadlines and exceptions.</li>
@@ -705,7 +777,9 @@ export default function UnderstandingMootProblemsPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#c9ad78]">
                 Your practice problem
               </p>
-              <h3 className="mt-4 font-serif text-2xl">The Public Examination Dispute</h3>
+              <h3 className="mt-4 font-serif text-2xl">
+                The Public Examination Dispute
+              </h3>
               <p className="mt-4 text-sm leading-7 text-[#f6f3eb]/75">
                 A state examination authority publishes a recruitment
                 notification stating that applicants must satisfy a
@@ -867,13 +941,13 @@ function KnowledgeCheck() {
           <h3 className="mt-3 font-serif text-lg leading-relaxed">
             {question.question}
           </h3>
+
           <div className="mt-5 space-y-3">
             {question.options.map((option, optionIndex) => {
               const selected = answers[index] === optionIndex;
               const correct = question.answer === optionIndex;
 
-              let style =
-                "border-[#172b3a]/10 hover:border-[#b69a65]/60";
+              let style = "border-[#172b3a]/10 hover:border-[#b69a65]/60";
 
               if (selected) {
                 style = "border-[#b69a65] bg-[#eae5d9]";
@@ -934,8 +1008,8 @@ function KnowledgeCheck() {
             {score === questions.length
               ? "Excellent. You have understood the key concepts."
               : score >= 3
-              ? "Good progress. Review the explanations for the questions you missed."
-              : "Review the topic and try the questions again."}
+                ? "Good progress. Review the explanations for the questions you missed."
+                : "Review the topic and try the questions again."}
           </p>
           <button
             type="button"
@@ -952,7 +1026,7 @@ function KnowledgeCheck() {
         <div>
           <button
             type="button"
-            disabled={answers.filter((answer) => answer !== undefined).length !== questions.length}
+            disabled={answers.length !== questions.length || answers.some((answer) => answer === undefined)}
             onClick={() => setSubmitted(true)}
             className="bg-[#172b3a] px-7 py-3 text-sm font-semibold text-[#f6f3eb] transition hover:bg-[#29465a] disabled:cursor-not-allowed disabled:opacity-40"
           >
