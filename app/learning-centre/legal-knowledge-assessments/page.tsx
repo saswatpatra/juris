@@ -209,6 +209,7 @@ export default function LegalKnowledgeAssessments() {
   const [current, setCurrent] = useState(0);
 
   const question = questions[current];
+
   const score = questions.reduce(
     (total, item, index) =>
       total + (answers[index] === item.correct ? 1 : 0),
@@ -218,7 +219,9 @@ export default function LegalKnowledgeAssessments() {
   const answeredCount = Object.keys(answers).length;
   const percentage = Math.round((score / questions.length) * 100);
 
-  const categories = [...new Set(questions.map((item) => item.category))];
+  const categories = Array.from(
+    new Set(questions.map((item) => item.category))
+  );
 
   const categoryResults = categories.map((category) => {
     const indexes = questions
@@ -274,9 +277,11 @@ export default function LegalKnowledgeAssessments() {
             <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#d9c18b]">
               Learning Centre / Assessments
             </p>
+
             <h1 className="mt-4 font-serif text-4xl leading-tight md:text-5xl">
               Legal Knowledge Assessments
             </h1>
+
             <p className="mt-5 text-base leading-8 text-[#d8dce4]">
               Test your understanding of academic legal writing, citation,
               legal research, professional drafting and moot court through
@@ -295,10 +300,12 @@ export default function LegalKnowledgeAssessments() {
                   <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a88b4d]">
                     Comprehensive assessment
                   </p>
+
                   <h2 className="mt-2 font-serif text-2xl">
                     15 questions · 5 subject areas
                   </h2>
                 </div>
+
                 <span className="text-sm text-[#687181]">
                   {answeredCount} / {questions.length} answered
                 </span>
@@ -337,6 +344,7 @@ export default function LegalKnowledgeAssessments() {
                 <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a88b4d]">
                   {question.category}
                 </span>
+
                 <span className="text-xs text-[#89909b]">
                   Question {current + 1} of {questions.length}
                 </span>
@@ -366,6 +374,7 @@ export default function LegalKnowledgeAssessments() {
                     >
                       {String.fromCharCode(65 + index)}
                     </span>
+
                     <span className="text-sm leading-7">{option}</span>
                   </button>
                 ))}
@@ -384,7 +393,9 @@ export default function LegalKnowledgeAssessments() {
                   {current < questions.length - 1 ? (
                     <button
                       onClick={() =>
-                        setCurrent(Math.min(questions.length - 1, current + 1))
+                        setCurrent(
+                          Math.min(questions.length - 1, current + 1)
+                        )
                       }
                       className="bg-[#17243a] px-5 py-3 text-sm text-white"
                     >
@@ -428,7 +439,10 @@ export default function LegalKnowledgeAssessments() {
                 </span>
               </div>
 
-              <p className="mt-7 font-serif text-2xl">{score} / {questions.length}</p>
+              <p className="mt-7 font-serif text-2xl">
+                {score} / {questions.length}
+              </p>
+
               <p className="mt-2 text-sm text-[#687181]">
                 {getPerformance()}
               </p>
@@ -438,6 +452,7 @@ export default function LegalKnowledgeAssessments() {
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a88b4d]">
                 Subject breakdown
               </p>
+
               <h3 className="mt-2 font-serif text-2xl">
                 Performance by learning area
               </h3>
@@ -447,10 +462,12 @@ export default function LegalKnowledgeAssessments() {
                   <div key={item.category}>
                     <div className="flex flex-wrap items-center justify-between gap-3">
                       <p className="text-sm font-medium">{item.category}</p>
+
                       <p className="text-sm text-[#687181]">
                         {item.correct} / {item.total} correct
                       </p>
                     </div>
+
                     <div className="mt-3 h-2 bg-[#eee9df]">
                       <div
                         className="h-full bg-[#a88b4d]"
@@ -466,6 +483,7 @@ export default function LegalKnowledgeAssessments() {
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a88b4d]">
                 Answer review
               </p>
+
               <h3 className="mt-2 font-serif text-2xl">
                 Questions and explanations
               </h3>
@@ -483,6 +501,7 @@ export default function LegalKnowledgeAssessments() {
                         <span className="text-xs font-semibold uppercase tracking-widest text-[#a88b4d]">
                           {item.category}
                         </span>
+
                         <span
                           className={`text-xs font-semibold ${
                             correct ? "text-[#657d5d]" : "text-[#a45e50]"
@@ -510,6 +529,7 @@ export default function LegalKnowledgeAssessments() {
                         <p className="text-xs font-semibold uppercase tracking-widest text-[#a88b4d]">
                           Explanation
                         </p>
+
                         <p className="mt-2 text-sm leading-7 text-[#596477]">
                           {item.explanation}
                         </p>
@@ -542,6 +562,7 @@ export default function LegalKnowledgeAssessments() {
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#a88b4d]">
             Assessment information
           </p>
+
           <p className="mt-3 text-sm leading-7 text-[#596477]">
             This is an introductory educational assessment, not a formal
             examination or professional qualification. Questions test
@@ -559,6 +580,7 @@ export default function LegalKnowledgeAssessments() {
           >
             ← Oral Advocacy Practice
           </Link>
+
           <Link
             href="/learning-centre"
             className="text-sm font-medium text-[#80652e] hover:text-[#17243a]"
