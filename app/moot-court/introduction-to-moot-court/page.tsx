@@ -1,14 +1,9 @@
+
 "use client";
 
 import React from "react";
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
-
-export const metadata = {
-  title: "Introduction to Moot Court | JurisGuide",
-  description:
-    "Understand moot court competitions, their purpose, structure, participants, stages and the practical skills developed through mooting.",
-};
 
 const contents = [
   ["01", "What is moot court?", "what-is-moot-court"],
