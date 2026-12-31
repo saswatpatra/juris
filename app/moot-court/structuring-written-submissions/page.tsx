@@ -1,4 +1,3 @@
-```tsx
 "use client";
 
 import React, { useState } from "react";
@@ -149,12 +148,14 @@ export default function StructuringWrittenSubmissions() {
                 <span>{title}</span>
               </a>
             ))}
+
             <a
               href="#practice"
               className="block border-t border-[#ded9cd] pt-4 text-sm text-[#9b8150]"
             >
               Practical exercise
             </a>
+
             <a
               href="#knowledge-check"
               className="block text-sm text-[#9b8150]"
@@ -312,9 +313,7 @@ export default function StructuringWrittenSubmissions() {
                 <p className="mt-3 text-sm text-[#52616a]">
                   In the matter of:
                 </p>
-                <p className="mt-3 font-serif text-lg">
-                  A v. B
-                </p>
+                <p className="mt-3 font-serif text-lg">A v. B</p>
                 <p className="mt-8 text-sm font-semibold">
                   MEMORIAL ON BEHALF OF THE PETITIONER
                 </p>
@@ -817,4 +816,3 @@ export default function StructuringWrittenSubmissions() {
     </main>
   );
 }
-```
