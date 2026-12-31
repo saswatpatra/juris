@@ -1,4 +1,6 @@
 
+/* eslint-disable react/no-unescaped-entities */
+
 import Link from "next/link";
 
 export const metadata = {
@@ -72,7 +74,8 @@ const revisions = [
   {
     heading: "Use specific expressions",
     before: "The payment shall be made soon.",
-    after: "The payment must be made within 15 days after receipt of the invoice.",
+    after:
+      "The payment must be made within 15 days after receipt of the invoice.",
     explanation:
       "A specific period is easier to understand and apply than an undefined expression such as 'soon'.",
   },
@@ -102,24 +105,47 @@ export default function LegalDraftingPrinciplesPage() {
           </Link>
 
           <nav className="hidden items-center gap-7 text-sm text-[#172b3a]/65 md:flex">
-            <Link href="/" className="hover:text-[#b69a65]">Home</Link>
-            <Link href="/academic-writing" className="hover:text-[#b69a65]">Academic Writing</Link>
-            <Link href="/citation-and-referencing" className="hover:text-[#b69a65]">Citation</Link>
-            <Link href="/legal-research-hub" className="hover:text-[#b69a65]">Legal Research</Link>
-            <Link href="/professional-legal-drafting" className="text-[#9b8050]">Legal Drafting</Link>
+            <Link href="/" className="hover:text-[#b69a65]">
+              Home
+            </Link>
+            <Link href="/academic-writing" className="hover:text-[#b69a65]">
+              Academic Writing
+            </Link>
+            <Link
+              href="/citation-and-referencing"
+              className="hover:text-[#b69a65]"
+            >
+              Citation
+            </Link>
+            <Link href="/legal-research-hub" className="hover:text-[#b69a65]">
+              Legal Research
+            </Link>
+            <Link
+              href="/professional-legal-drafting"
+              className="text-[#9b8050]"
+            >
+              Legal Drafting
+            </Link>
           </nav>
         </div>
       </header>
 
       <div className="mx-auto max-w-7xl px-6 pt-8 lg:px-10">
         <div className="text-sm text-[#172b3a]/50">
-          <Link href="/" className="hover:text-[#b69a65]">Home</Link>
+          <Link href="/" className="hover:text-[#b69a65]">
+            Home
+          </Link>
           <span className="mx-2">/</span>
-          <Link href="/professional-legal-drafting" className="hover:text-[#b69a65]">
+          <Link
+            href="/professional-legal-drafting"
+            className="hover:text-[#b69a65]"
+          >
             Professional Legal Drafting
           </Link>
           <span className="mx-2">/</span>
-          <span className="text-[#172b3a]/80">Legal Drafting Principles and Language</span>
+          <span className="text-[#172b3a]/80">
+            Legal Drafting Principles and Language
+          </span>
         </div>
       </div>
 
@@ -145,16 +171,24 @@ export default function LegalDraftingPrinciplesPage() {
 
             <div className="mt-10 flex flex-wrap gap-8 border-y border-[#172b3a]/10 py-6">
               <div>
-                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">Section</p>
+                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">
+                  Section
+                </p>
                 <p className="mt-2 text-sm font-medium">Professional Skills</p>
               </div>
               <div>
-                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">Module</p>
+                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">
+                  Module
+                </p>
                 <p className="mt-2 text-sm font-medium">02 of 12</p>
               </div>
               <div>
-                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">Focus</p>
-                <p className="mt-2 text-sm font-medium">Language and Expression</p>
+                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">
+                  Focus
+                </p>
+                <p className="mt-2 text-sm font-medium">
+                  Language and Expression
+                </p>
               </div>
             </div>
           </div>
@@ -203,8 +237,12 @@ export default function LegalDraftingPrinciplesPage() {
 
         <article className="min-w-0 max-w-3xl space-y-16">
           <section id="principles" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">01 · Core principles</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Core principles of legal drafting</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              01 · Core principles
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Core principles of legal drafting
+            </h2>
 
             <p className="mt-6 leading-8 text-[#172b3a]/70">
               Legal drafting should communicate the intended meaning in a
@@ -215,10 +253,17 @@ export default function LegalDraftingPrinciplesPage() {
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
               {principles.map((item) => (
-                <div key={item.number} className="border border-[#172b3a]/10 bg-[#fbf9f4] p-6">
-                  <span className="font-serif text-2xl text-[#b69a65]">{item.number}</span>
+                <div
+                  key={item.number}
+                  className="border border-[#172b3a]/10 bg-[#fbf9f4] p-6"
+                >
+                  <span className="font-serif text-2xl text-[#b69a65]">
+                    {item.number}
+                  </span>
                   <h3 className="mt-4 font-serif text-xl">{item.title}</h3>
-                  <p className="mt-3 text-sm leading-7 text-[#172b3a]/60">{item.description}</p>
+                  <p className="mt-3 text-sm leading-7 text-[#172b3a]/60">
+                    {item.description}
+                  </p>
                 </div>
               ))}
             </div>
@@ -233,8 +278,12 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="plain-language" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">02 · Plain language</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Plain language and legal terminology</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              02 · Plain language
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Plain language and legal terminology
+            </h2>
 
             <p className="mt-6 leading-8 text-[#172b3a]/70">
               Plain language aims to make information understandable to its
@@ -243,7 +292,9 @@ export default function LegalDraftingPrinciplesPage() {
               have a specific legal meaning.
             </p>
 
-            <h3 className="mt-8 font-serif text-2xl">When legal terminology is necessary</h3>
+            <h3 className="mt-8 font-serif text-2xl">
+              When legal terminology is necessary
+            </h3>
             <p className="mt-4 leading-8 text-[#172b3a]/70">
               Expressions such as consideration, indemnity, jurisdiction,
               limitation, injunction and fiduciary duty may carry specific
@@ -251,7 +302,9 @@ export default function LegalDraftingPrinciplesPage() {
               sometimes change or weaken the intended meaning.
             </p>
 
-            <h3 className="mt-8 font-serif text-2xl">When simpler language is better</h3>
+            <h3 className="mt-8 font-serif text-2xl">
+              When simpler language is better
+            </h3>
             <div className="mt-5 space-y-4">
               {[
                 ["Prior to", "Before"],
@@ -260,7 +313,10 @@ export default function LegalDraftingPrinciplesPage() {
                 ["At this point in time", "Now"],
                 ["In accordance with", "Under, where legally appropriate"],
               ].map(([formal, simple]) => (
-                <div key={formal} className="grid grid-cols-2 border-b border-[#172b3a]/10 py-3 text-sm">
+                <div
+                  key={formal}
+                  className="grid grid-cols-2 border-b border-[#172b3a]/10 py-3 text-sm"
+                >
                   <span className="text-[#172b3a]/50">{formal}</span>
                   <span className="font-medium">{simple}</span>
                 </div>
@@ -275,8 +331,12 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="clarity" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">03 · Clarity and precision</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Clarity and precision</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              03 · Clarity and precision
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Clarity and precision
+            </h2>
 
             <p className="mt-6 leading-8 text-[#172b3a]/70">
               Clarity concerns how easily a reader can understand a
@@ -285,18 +345,29 @@ export default function LegalDraftingPrinciplesPage() {
             </p>
 
             <div className="mt-8 border border-[#172b3a]/10 bg-[#fbf9f4] p-7">
-              <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#9b8050]">Illustrative comparison</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#9b8050]">
+                Illustrative comparison
+              </p>
               <div className="mt-5">
-                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">Unclear</p>
-                <p className="mt-2 font-serif text-xl">The payment should be made shortly.</p>
+                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">
+                  Unclear
+                </p>
+                <p className="mt-2 font-serif text-xl">
+                  The payment should be made shortly.
+                </p>
                 <p className="mt-2 text-sm leading-7 text-[#172b3a]/55">
                   The word "shortly" does not establish a definite deadline.
                 </p>
               </div>
               <div className="my-6 border-t border-[#172b3a]/10" />
               <div>
-                <p className="text-xs uppercase tracking-wider text-[#9b8050]">More precise</p>
-                <p className="mt-2 font-serif text-xl">The payment must be made within 15 calendar days after receipt of the invoice.</p>
+                <p className="text-xs uppercase tracking-wider text-[#9b8050]">
+                  More precise
+                </p>
+                <p className="mt-2 font-serif text-xl">
+                  The payment must be made within 15 calendar days after
+                  receipt of the invoice.
+                </p>
                 <p className="mt-2 text-sm leading-7 text-[#172b3a]/55">
                   The revised wording identifies the obligation and a defined
                   period. The actual deadline should be selected according to
@@ -305,7 +376,9 @@ export default function LegalDraftingPrinciplesPage() {
               </div>
             </div>
 
-            <h3 className="mt-8 font-serif text-2xl">Questions that improve precision</h3>
+            <h3 className="mt-8 font-serif text-2xl">
+              Questions that improve precision
+            </h3>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-[#172b3a]/65">
               <li>• Who is responsible for the action?</li>
               <li>• What exactly must be done?</li>
@@ -316,8 +389,12 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="sentences" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">04 · Sentence construction</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Sentence construction</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              04 · Sentence construction
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Sentence construction
+            </h2>
 
             <p className="mt-6 leading-8 text-[#172b3a]/70">
               Long sentences are not automatically wrong in legal writing.
@@ -326,15 +403,21 @@ export default function LegalDraftingPrinciplesPage() {
               Organise each sentence around a clear idea.
             </p>
 
-            <h3 className="mt-8 font-serif text-2xl">Use direct sentence structures</h3>
+            <h3 className="mt-8 font-serif text-2xl">
+              Use direct sentence structures
+            </h3>
             <div className="mt-5 space-y-5">
               <div className="border-l-2 border-[#b69a65] pl-5">
-                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">Less direct</p>
+                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">
+                  Less direct
+                </p>
                 <p className="mt-2 leading-7 text-[#172b3a]/70">
                   The documents are required to be submitted by the applicant
                   before the expiry of the prescribed period.
                 </p>
-                <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-[#9b8050]">More direct</p>
+                <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-[#9b8050]">
+                  More direct
+                </p>
                 <p className="mt-2 leading-7">
                   The applicant must submit the documents before the
                   prescribed period expires.
@@ -342,19 +425,25 @@ export default function LegalDraftingPrinciplesPage() {
               </div>
 
               <div className="border-l-2 border-[#b69a65] pl-5">
-                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">Less direct</p>
+                <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">
+                  Less direct
+                </p>
                 <p className="mt-2 leading-7 text-[#172b3a]/70">
                   It is necessary for the contractor to ensure that the
                   materials are delivered.
                 </p>
-                <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-[#9b8050]">More direct</p>
+                <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-[#9b8050]">
+                  More direct
+                </p>
                 <p className="mt-2 leading-7">
                   The contractor must ensure delivery of the materials.
                 </p>
               </div>
             </div>
 
-            <h3 className="mt-8 font-serif text-2xl">Keep related ideas together</h3>
+            <h3 className="mt-8 font-serif text-2xl">
+              Keep related ideas together
+            </h3>
             <p className="mt-4 leading-8 text-[#172b3a]/70">
               A sentence should not force the reader to connect several
               distant ideas. Separate distinct obligations or conditions
@@ -364,8 +453,12 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="ambiguity" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">05 · Ambiguity</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Avoiding ambiguity</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              05 · Ambiguity
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Avoiding ambiguity
+            </h2>
 
             <p className="mt-6 leading-8 text-[#172b3a]/70">
               Ambiguity arises when wording permits more than one reasonable
@@ -410,19 +503,31 @@ export default function LegalDraftingPrinciplesPage() {
               </div>
             </div>
 
-            <h3 className="mt-8 font-serif text-2xl">A practical ambiguity check</h3>
+            <h3 className="mt-8 font-serif text-2xl">
+              A practical ambiguity check
+            </h3>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-[#172b3a]/65">
               <li>• Could a pronoun refer to more than one person or thing?</li>
               <li>• Are deadlines and conditions sufficiently clear?</li>
               <li>• Does a phrase have more than one possible meaning?</li>
-              <li>• Are exceptions and qualifications attached to the correct obligation?</li>
-              <li>• Could a reader reasonably interpret the sentence differently from the drafter's intention?</li>
+              <li>
+                • Are exceptions and qualifications attached to the correct
+                obligation?
+              </li>
+              <li>
+                • Could a reader reasonably interpret the sentence
+                differently from the drafter's intention?
+              </li>
             </ul>
           </section>
 
           <section id="defined-terms" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">06 · Defined terms</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Defined terms and consistency</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              06 · Defined terms
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Defined terms and consistency
+            </h2>
 
             <p className="mt-6 leading-8 text-[#172b3a]/70">
               Legal documents sometimes define expressions to give them a
@@ -431,7 +536,9 @@ export default function LegalDraftingPrinciplesPage() {
             </p>
 
             <div className="mt-8 border border-[#172b3a]/10 bg-[#fbf9f4] p-7">
-              <p className="text-xs font-semibold uppercase tracking-wider text-[#9b8050]">Illustrative clause</p>
+              <p className="text-xs font-semibold uppercase tracking-wider text-[#9b8050]">
+                Illustrative clause
+              </p>
               <p className="mt-5 leading-8 text-[#172b3a]/75">
                 "ABC Private Limited, referred to in this Agreement as the
                 'Company', agrees to provide the services described in
@@ -443,13 +550,21 @@ export default function LegalDraftingPrinciplesPage() {
               </p>
             </div>
 
-            <h3 className="mt-8 font-serif text-2xl">Good practices for defined terms</h3>
+            <h3 className="mt-8 font-serif text-2xl">
+              Good practices for defined terms
+            </h3>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-[#172b3a]/65">
               <li>• Define a term when it has a useful, specific function.</li>
               <li>• Avoid defining ordinary expressions unnecessarily.</li>
               <li>• Use the defined expression consistently.</li>
-              <li>• Do not use two different terms for the same party without a clear reason.</li>
-              <li>• Check that the definition matches how the expression is used later.</li>
+              <li>
+                • Do not use two different terms for the same party without a
+                clear reason.
+              </li>
+              <li>
+                • Check that the definition matches how the expression is
+                used later.
+              </li>
             </ul>
 
             <p className="mt-6 text-sm leading-7 text-[#172b3a]/55">
@@ -460,8 +575,12 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="grammar" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">07 · Technical accuracy</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Grammar, punctuation and formatting</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              07 · Technical accuracy
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Grammar, punctuation and formatting
+            </h2>
 
             <p className="mt-6 leading-8 text-[#172b3a]/70">
               Grammar and punctuation are not merely cosmetic. A misplaced
@@ -470,21 +589,46 @@ export default function LegalDraftingPrinciplesPage() {
               information and understand the document's structure.
             </p>
 
-            <h3 className="mt-8 font-serif text-2xl">Pay attention to these areas</h3>
+            <h3 className="mt-8 font-serif text-2xl">
+              Pay attention to these areas
+            </h3>
             <div className="mt-6 space-y-4">
               {[
-                ["Punctuation", "Use punctuation carefully so that clauses and conditions are easy to follow."],
-                ["Capitalisation", "Apply consistent capitalisation to headings, defined terms and proper names."],
-                ["Numbering", "Use a logical and consistent numbering system for clauses, sections and subparagraphs."],
-                ["Lists", "Make sure items in a list follow a consistent grammatical structure."],
-                ["Dates and numbers", "Use an unambiguous and consistent format for dates, amounts and measurements."],
-                ["Cross-references", "Check that references to other clauses, schedules or attachments point to the correct location."],
+                [
+                  "Punctuation",
+                  "Use punctuation carefully so that clauses and conditions are easy to follow.",
+                ],
+                [
+                  "Capitalisation",
+                  "Apply consistent capitalisation to headings, defined terms and proper names.",
+                ],
+                [
+                  "Numbering",
+                  "Use a logical and consistent numbering system for clauses, sections and subparagraphs.",
+                ],
+                [
+                  "Lists",
+                  "Make sure items in a list follow a consistent grammatical structure.",
+                ],
+                [
+                  "Dates and numbers",
+                  "Use an unambiguous and consistent format for dates, amounts and measurements.",
+                ],
+                [
+                  "Cross-references",
+                  "Check that references to other clauses, schedules or attachments point to the correct location.",
+                ],
               ].map(([title, description]) => (
-                <div key={title} className="flex gap-5 border-b border-[#172b3a]/10 pb-4">
+                <div
+                  key={title}
+                  className="flex gap-5 border-b border-[#172b3a]/10 pb-4"
+                >
                   <span className="mt-1 text-[#b69a65]">◆</span>
                   <div>
                     <h3 className="font-medium">{title}</h3>
-                    <p className="mt-2 text-sm leading-7 text-[#172b3a]/60">{description}</p>
+                    <p className="mt-2 text-sm leading-7 text-[#172b3a]/60">
+                      {description}
+                    </p>
                   </div>
                 </div>
               ))}
@@ -492,8 +636,12 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="tone" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">08 · Professional tone</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Tone and professional expression</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              08 · Professional tone
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Tone and professional expression
+            </h2>
 
             <p className="mt-6 leading-8 text-[#172b3a]/70">
               Legal documents generally require a professional tone.
@@ -520,7 +668,9 @@ export default function LegalDraftingPrinciplesPage() {
             </div>
 
             <div className="mt-7 border-l-2 border-[#b69a65] pl-6">
-              <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">Illustrative comparison</p>
+              <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">
+                Illustrative comparison
+              </p>
               <p className="mt-3 leading-7 text-[#172b3a]/60">
                 "Your completely dishonest conduct is unacceptable."
               </p>
@@ -537,8 +687,12 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="revision" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">09 · Revision</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Revising and improving legal language</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              09 · Revision
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Revising and improving legal language
+            </h2>
 
             <p className="mt-6 leading-8 text-[#172b3a]/70">
               A first draft should be treated as a working version.
@@ -549,17 +703,26 @@ export default function LegalDraftingPrinciplesPage() {
 
             <div className="mt-8 space-y-5">
               {revisions.map((item, index) => (
-                <div key={item.heading} className="border border-[#172b3a]/10 bg-[#fbf9f4] p-6">
+                <div
+                  key={item.heading}
+                  className="border border-[#172b3a]/10 bg-[#fbf9f4] p-6"
+                >
                   <span className="text-xs font-semibold uppercase tracking-wider text-[#9b8050]">
                     Revision {index + 1}
                   </span>
                   <h3 className="mt-3 font-serif text-xl">{item.heading}</h3>
                   <div className="mt-5">
-                    <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">Before</p>
-                    <p className="mt-2 text-sm leading-7 text-[#172b3a]/60">{item.before}</p>
+                    <p className="text-xs uppercase tracking-wider text-[#172b3a]/40">
+                      Before
+                    </p>
+                    <p className="mt-2 text-sm leading-7 text-[#172b3a]/60">
+                      {item.before}
+                    </p>
                   </div>
                   <div className="mt-4">
-                    <p className="text-xs uppercase tracking-wider text-[#9b8050]">After</p>
+                    <p className="text-xs uppercase tracking-wider text-[#9b8050]">
+                      After
+                    </p>
                     <p className="mt-2 text-sm leading-7">{item.after}</p>
                   </div>
                   <p className="mt-4 border-t border-[#172b3a]/10 pt-4 text-sm leading-7 text-[#172b3a]/55">
@@ -569,7 +732,9 @@ export default function LegalDraftingPrinciplesPage() {
               ))}
             </div>
 
-            <h3 className="mt-9 font-serif text-2xl">A useful revision sequence</h3>
+            <h3 className="mt-9 font-serif text-2xl">
+              A useful revision sequence
+            </h3>
             <ol className="mt-5 list-decimal space-y-3 pl-5 text-sm leading-7 text-[#172b3a]/65">
               <li>Check whether the document achieves its intended purpose.</li>
               <li>Review the accuracy of facts and legal references.</li>
@@ -581,22 +746,49 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="mistakes" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">10 · Common mistakes</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Common language-related mistakes</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              10 · Common mistakes
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Common language-related mistakes
+            </h2>
 
             <div className="mt-7 space-y-4">
               {[
-                ["Using legal jargon without necessity", "Use technical expressions where they carry a specific meaning, and explain unfamiliar terms when appropriate."],
-                ["Writing unnecessarily long sentences", "Separate different ideas and obligations where doing so improves understanding."],
-                ["Using vague expressions", "Replace uncertain words with specific details where the document requires certainty."],
-                ["Changing terminology throughout", "Use consistent party names, defined terms and expressions."],
-                ["Relying only on spell-checking", "Review meaning, legal terminology, references and factual accuracy manually."],
-                ["Editing without checking legal effect", "Ensure that language changes do not unintentionally alter rights, duties or conditions."],
+                [
+                  "Using legal jargon without necessity",
+                  "Use technical expressions where they carry a specific meaning, and explain unfamiliar terms when appropriate.",
+                ],
+                [
+                  "Writing unnecessarily long sentences",
+                  "Separate different ideas and obligations where doing so improves understanding.",
+                ],
+                [
+                  "Using vague expressions",
+                  "Replace uncertain words with specific details where the document requires certainty.",
+                ],
+                [
+                  "Changing terminology throughout",
+                  "Use consistent party names, defined terms and expressions.",
+                ],
+                [
+                  "Relying only on spell-checking",
+                  "Review meaning, legal terminology, references and factual accuracy manually.",
+                ],
+                [
+                  "Editing without checking legal effect",
+                  "Ensure that language changes do not unintentionally alter rights, duties or conditions.",
+                ],
               ].map(([mistake, correction]) => (
-                <div key={mistake} className="border border-[#172b3a]/10 p-6">
+                <div
+                  key={mistake}
+                  className="border border-[#172b3a]/10 p-6"
+                >
                   <h3 className="font-medium">{mistake}</h3>
                   <p className="mt-3 text-sm leading-7 text-[#172b3a]/60">
-                    <span className="font-medium text-[#9b8050]">Improvement:</span>{" "}
+                    <span className="font-medium text-[#9b8050]">
+                      Improvement:
+                    </span>{" "}
                     {correction}
                   </p>
                 </div>
@@ -605,12 +797,20 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="exercise" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">11 · Practical application</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Practical drafting exercise</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              11 · Practical application
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Practical drafting exercise
+            </h2>
 
             <div className="mt-7 border border-[#b69a65]/40 bg-[#fbf9f4] p-7 sm:p-8">
-              <span className="text-xs font-semibold uppercase tracking-wider text-[#9b8050]">Scenario</span>
-              <h3 className="mt-4 font-serif text-2xl">Improve the wording</h3>
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#9b8050]">
+                Scenario
+              </span>
+              <h3 className="mt-4 font-serif text-2xl">
+                Improve the wording
+              </h3>
               <p className="mt-4 text-sm leading-7 text-[#172b3a]/65">
                 A draft agreement contains the following sentence:
               </p>
@@ -624,7 +824,10 @@ export default function LegalDraftingPrinciplesPage() {
                 <li>Identify the vague expressions.</li>
                 <li>Identify the unclear obligation or timing.</li>
                 <li>Rewrite the sentence using more precise language.</li>
-                <li>Identify what additional information is needed before finalising it.</li>
+                <li>
+                  Identify what additional information is needed before
+                  finalising it.
+                </li>
               </ol>
 
               <details className="mt-8 border-t border-[#172b3a]/10 pt-5">
@@ -633,7 +836,9 @@ export default function LegalDraftingPrinciplesPage() {
                 </summary>
                 <div className="mt-5 space-y-4 text-sm leading-7 text-[#172b3a]/65">
                   <p>
-                    <strong className="text-[#172b3a]">Illustrative revision:</strong>
+                    <strong className="text-[#172b3a]">
+                      Illustrative revision:
+                    </strong>
                   </p>
                   <p className="font-medium text-[#172b3a]">
                     "The supplier must deliver the materials by 30 June 2027.
@@ -659,8 +864,12 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section id="test" className="scroll-mt-8">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">12 · Knowledge check</span>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">Test your understanding</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              12 · Knowledge check
+            </span>
+            <h2 className="mt-4 font-serif text-3xl sm:text-4xl">
+              Test your understanding
+            </h2>
 
             <p className="mt-5 leading-8 text-[#172b3a]/65">
               Review each question and reveal the answer with its explanation.
@@ -669,15 +878,18 @@ export default function LegalDraftingPrinciplesPage() {
             <div className="mt-8 space-y-5">
               {[
                 {
-                  question: "1. What is the main purpose of plain language in legal drafting?",
+                  question:
+                    "1. What is the main purpose of plain language in legal drafting?",
                   options: [
                     "To remove every legal term",
                     "To make legal meaning understandable without unnecessary complexity",
                     "To make documents informal",
                     "To shorten every document regardless of purpose",
                   ],
-                  answer: "To make legal meaning understandable without unnecessary complexity.",
-                  explanation: "Plain language improves understanding while retaining necessary legal terminology and meaning.",
+                  answer:
+                    "To make legal meaning understandable without unnecessary complexity.",
+                  explanation:
+                    "Plain language improves understanding while retaining necessary legal terminology and meaning.",
                 },
                 {
                   question: "2. Which expression is generally more precise?",
@@ -687,8 +899,10 @@ export default function LegalDraftingPrinciplesPage() {
                     "Payment must be made within 15 calendar days after receipt of the invoice",
                     "Payment must be made at the appropriate time",
                   ],
-                  answer: "Payment must be made within 15 calendar days after receipt of the invoice.",
-                  explanation: "It identifies a definite period and the event from which the period begins.",
+                  answer:
+                    "Payment must be made within 15 calendar days after receipt of the invoice.",
+                  explanation:
+                    "It identifies a definite period and the event from which the period begins.",
                 },
                 {
                   question: "3. Why are defined terms used?",
@@ -698,8 +912,10 @@ export default function LegalDraftingPrinciplesPage() {
                     "To give an expression a specific meaning within the document",
                     "To avoid identifying the parties",
                   ],
-                  answer: "To give an expression a specific meaning within the document.",
-                  explanation: "Defined terms can make repeated references shorter and more consistent.",
+                  answer:
+                    "To give an expression a specific meaning within the document.",
+                  explanation:
+                    "Defined terms can make repeated references shorter and more consistent.",
                 },
                 {
                   question: "4. What is a drafting ambiguity?",
@@ -709,8 +925,10 @@ export default function LegalDraftingPrinciplesPage() {
                     "A correctly numbered clause",
                     "A verified legal reference",
                   ],
-                  answer: "A phrase that permits more than one reasonable interpretation.",
-                  explanation: "Ambiguous wording can create uncertainty about the intended meaning.",
+                  answer:
+                    "A phrase that permits more than one reasonable interpretation.",
+                  explanation:
+                    "Ambiguous wording can create uncertainty about the intended meaning.",
                 },
                 {
                   question: "5. What should happen during revision?",
@@ -720,16 +938,23 @@ export default function LegalDraftingPrinciplesPage() {
                     "Language, accuracy, structure and consistency should be reviewed",
                     "All legal terminology should be removed",
                   ],
-                  answer: "Language, accuracy, structure and consistency should be reviewed.",
-                  explanation: "Revision should improve the document without unintentionally changing its legal effect.",
+                  answer:
+                    "Language, accuracy, structure and consistency should be reviewed.",
+                  explanation:
+                    "Revision should improve the document without unintentionally changing its legal effect.",
                 },
               ].map((item, index) => (
-                <div key={index} className="border border-[#172b3a]/10 bg-[#fbf9f4] p-6 sm:p-7">
+                <div
+                  key={index}
+                  className="border border-[#172b3a]/10 bg-[#fbf9f4] p-6 sm:p-7"
+                >
                   <h3 className="font-medium leading-7">{item.question}</h3>
                   <ol className="mt-5 space-y-3 text-sm leading-6 text-[#172b3a]/65">
                     {item.options.map((option, optionIndex) => (
                       <li key={option}>
-                        <span className="mr-2 text-[#b69a65]">{String.fromCharCode(65 + optionIndex)}.</span>
+                        <span className="mr-2 text-[#b69a65]">
+                          {String.fromCharCode(65 + optionIndex)}.
+                        </span>
                         {option}
                       </li>
                     ))}
@@ -739,7 +964,10 @@ export default function LegalDraftingPrinciplesPage() {
                       Show answer and explanation
                     </summary>
                     <div className="mt-4 text-sm leading-7 text-[#172b3a]/65">
-                      <p><strong className="text-[#172b3a]">Answer:</strong> {item.answer}</p>
+                      <p>
+                        <strong className="text-[#172b3a]">Answer:</strong>{" "}
+                        {item.answer}
+                      </p>
                       <p className="mt-2">{item.explanation}</p>
                     </div>
                   </details>
@@ -749,14 +977,31 @@ export default function LegalDraftingPrinciplesPage() {
           </section>
 
           <section className="border border-[#b69a65]/30 bg-[#fbf9f4] p-7 sm:p-9">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">Module summary</span>
-            <h2 className="mt-4 font-serif text-3xl">What you should take away</h2>
+            <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
+              Module summary
+            </span>
+            <h2 className="mt-4 font-serif text-3xl">
+              What you should take away
+            </h2>
             <ul className="mt-6 space-y-4 text-sm leading-7 text-[#172b3a]/65">
-              <li>• Effective legal language prioritises clarity, precision and accuracy.</li>
-              <li>• Plain language should preserve necessary legal meaning.</li>
-              <li>• Specific wording helps reduce uncertainty and ambiguity.</li>
-              <li>• Defined terms and consistent formatting improve document coherence.</li>
-              <li>• Revision must improve expression without unintentionally changing legal effect.</li>
+              <li>
+                • Effective legal language prioritises clarity, precision
+                and accuracy.
+              </li>
+              <li>
+                • Plain language should preserve necessary legal meaning.
+              </li>
+              <li>
+                • Specific wording helps reduce uncertainty and ambiguity.
+              </li>
+              <li>
+                • Defined terms and consistent formatting improve document
+                coherence.
+              </li>
+              <li>
+                • Revision must improve expression without unintentionally
+                changing legal effect.
+              </li>
             </ul>
           </section>
 
@@ -794,7 +1039,10 @@ export default function LegalDraftingPrinciplesPage() {
 
       <footer className="border-t border-[#172b3a]/10">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-6 py-8 text-sm text-[#172b3a]/50 sm:flex-row lg:px-10">
-          <Link href="/" className="font-serif text-lg font-semibold text-[#172b3a]">
+          <Link
+            href="/"
+            className="font-serif text-lg font-semibold text-[#172b3a]"
+          >
             JurisGuide<span className="text-[#b69a65]">.</span>
           </Link>
           <p>Learn. Research. Write. Draft.</p>
