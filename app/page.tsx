@@ -150,7 +150,10 @@ export default function Home() {
               <a className="button-primary" href="#explore">
                 Explore JurisGuide <span>↗</span>
               </a>
-              <a className="text-link" href="/academic-writing/understanding-legal-writing">
+              <a
+                className="text-link"
+                href="/academic-writing/understanding-legal-writing"
+              >
                 New to legal writing? <span>Start here →</span>
               </a>
             </div>
@@ -161,7 +164,10 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="hero-visual" aria-label="Editorial legal research illustration">
+          <div
+            className="hero-visual"
+            aria-label="Editorial legal research illustration"
+          >
             <div className="visual-topline">
               <span>THE PRACTICE OF LEGAL THINKING</span>
               <span>EST. 2026</span>
@@ -222,24 +228,6 @@ export default function Home() {
           <span>EXPLORE WHAT YOU NEED</span>
           <a href="#explore">SCROLL TO DISCOVER ↓</a>
         </div>
-      </section>
-
-      <section className="beginner-strip" id="beginner">
-        <div className="beginner-icon">↗</div>
-        <div className="beginner-copy">
-          <span className="section-kicker">YOUR STARTING POINT</span>
-          <h2>Legal writing feels complicated? Start with the fundamentals.</h2>
-          <p>
-            Understand the basics before worrying about formats, footnotes
-            and formal language.
-          </p>
-        </div>
-        <a
-          href="/academic-writing/understanding-legal-writing"
-          className="beginner-link"
-        >
-          Find your starting point <span>→</span>
-        </a>
       </section>
 
       <section className="explore-section section-pad" id="explore">
@@ -420,17 +408,26 @@ export default function Home() {
           <div>
             <span>01</span>
             <h3>Understand</h3>
-            <p>Learn why a document or method exists before learning its structure.</p>
+            <p>
+              Learn why a document or method exists before learning its
+              structure.
+            </p>
           </div>
           <div>
             <span>02</span>
             <h3>Examine</h3>
-            <p>Study examples, legal sources and the reasoning behind good work.</p>
+            <p>
+              Study examples, legal sources and the reasoning behind good
+              work.
+            </p>
           </div>
           <div>
             <span>03</span>
             <h3>Apply</h3>
-            <p>Use practical guidance, model documents and tools to develop your skills.</p>
+            <p>
+              Use practical guidance, model documents and tools to develop
+              your skills.
+            </p>
           </div>
         </div>
       </section>
