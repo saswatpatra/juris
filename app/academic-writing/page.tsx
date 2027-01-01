@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 
 export const metadata = {
@@ -42,39 +41,6 @@ const writingFormats = [
   },
 ];
 
-const foundations = [
-  {
-    title: "Understanding legal writing",
-    description:
-      "Learn what distinguishes legal academic writing from general academic and descriptive writing.",
-    href: "/academic-writing/understanding-legal-writing",
-  },
-  {
-    title: "Structuring your work",
-    description:
-      "Organise introductions, arguments, sections and conclusions into a logical sequence.",
-    href: "/academic-writing/structuring-your-work",
-  },
-  {
-    title: "Legal reasoning and analysis",
-    description:
-      "Move beyond describing the law to interpreting, applying and evaluating legal principles.",
-    href: "/academic-writing/legal-reasoning-and-analysis",
-  },
-  {
-    title: "Research and source integration",
-    description:
-      "Find relevant legal authorities and academic materials, evaluate their reliability and incorporate them responsibly.",
-    href: "/academic-writing/research-and-source-integration",
-  },
-  {
-    title: "Editing and proofreading",
-    description:
-      "Improve clarity, consistency, academic tone and the overall quality of your writing.",
-    href: "/academic-writing/editing-and-proofreading",
-  },
-];
-
 export default function AcademicWritingPage() {
   return (
     <main className="min-h-screen bg-[#f6f3eb] text-[#172b3a]">
@@ -90,9 +56,6 @@ export default function AcademicWritingPage() {
             </Link>
             <a href="#formats" className="hover:underline">
               Writing formats
-            </a>
-            <a href="#foundations" className="hover:underline">
-              Core skills
             </a>
           </nav>
         </div>
@@ -232,60 +195,6 @@ export default function AcademicWritingPage() {
               </Link>
             </article>
           ))}
-        </div>
-      </section>
-
-      <section id="foundations" className="bg-[#172b3a] text-[#f6f3eb]">
-        <div className="mx-auto max-w-7xl px-6 py-16">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-[#c5aa76]">
-            Essential knowledge
-          </p>
-          <h2 className="font-serif text-3xl md:text-4xl">
-            The skills behind good legal writing.
-          </h2>
-          <p className="mt-4 max-w-2xl leading-7 text-[#d0d7d9]">
-            Before producing strong academic work, develop the skills that
-            support it. These five modules form the foundation for essays,
-            research papers and other academic formats.
-          </p>
-
-          <div className="mt-10 divide-y divide-white/15 border-y border-white/15">
-            {foundations.map((item, index) => (
-              <div
-                key={item.title}
-                className="grid gap-3 py-6 md:grid-cols-[60px_1fr_1.2fr]"
-              >
-                <span className="text-sm text-[#c5aa76]">
-                  0{index + 1}
-                </span>
-
-                <h3 className="font-serif text-xl">
-                  <Link
-                    href={item.href}
-                    className="transition hover:text-[#c5aa76]"
-                  >
-                    {item.title} →
-                  </Link>
-                </h3>
-
-                <p className="leading-7 text-[#d0d7d9]">
-                  {item.description}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
-            <p className="text-sm text-[#d0d7d9]">
-              Five foundational modules. One complete learning pathway.
-            </p>
-            <Link
-              href="/academic-writing/understanding-legal-writing"
-              className="border-b border-[#c5aa76] pb-1 text-sm font-semibold text-[#f6f3eb] transition hover:text-[#c5aa76]"
-            >
-              Begin with Module 01 →
-            </Link>
-          </div>
         </div>
       </section>
 
