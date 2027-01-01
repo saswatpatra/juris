@@ -14,10 +14,11 @@ export default function MotionProvider({
 
     if (reduceMotion) return;
 
+    // Do not apply reveal animations to large parent containers
+    // such as <article>. Animate their individual sections instead.
     const revealSelector = [
       "main > section",
       "main section",
-      "main article",
       "main [class*='card']",
       "main [class*='Card']",
       "main .task-item",
@@ -35,8 +36,8 @@ export default function MotionProvider({
         });
       },
       {
-        threshold: 0.12,
-        rootMargin: "0px 0px -35px 0px",
+        threshold: 0.01,
+        rootMargin: "0px 0px -20px 0px",
       }
     );
 
@@ -46,6 +47,7 @@ export default function MotionProvider({
           if (!element.dataset.jgMotionBound) {
             element.dataset.jgMotionBound = "true";
             element.classList.add("jg-reveal");
+
             element.style.setProperty(
               "--jg-delay",
               `${Math.min((index % 5) * 65, 260)}ms`
@@ -83,9 +85,7 @@ export default function MotionProvider({
   return (
     <>
       <style jsx global>{`
-        /* --------------------------------
-           GLOBAL PAGE TRANSITIONS
-        -------------------------------- */
+        /* PAGE TRANSITIONS */
 
         main {
           animation: jg-page-enter 650ms
@@ -102,9 +102,7 @@ export default function MotionProvider({
           }
         }
 
-        /* --------------------------------
-           SCROLL REVEAL
-        -------------------------------- */
+        /* SCROLL REVEAL */
 
         .jg-reveal {
           opacity: 0;
@@ -113,7 +111,6 @@ export default function MotionProvider({
             opacity 850ms cubic-bezier(0.22, 1, 0.36, 1),
             transform 850ms cubic-bezier(0.22, 1, 0.36, 1);
           transition-delay: var(--jg-delay, 0ms);
-          will-change: opacity, transform;
         }
 
         .jg-reveal.jg-visible {
@@ -121,9 +118,7 @@ export default function MotionProvider({
           transform: translate3d(0, 0, 0);
         }
 
-        /* --------------------------------
-           INTERACTIVE ELEMENTS
-        -------------------------------- */
+        /* INTERACTIVE ELEMENTS */
 
         .jg-interactive {
           transition:
@@ -147,14 +142,11 @@ export default function MotionProvider({
           outline-offset: 4px;
         }
 
-        /* --------------------------------
-           HERO PAPER ANIMATION
-        -------------------------------- */
+        /* HERO PAPER ANIMATION */
 
         .visual-document {
           transform-origin: center center;
           animation: jg-paper-float 8s ease-in-out infinite;
-          will-change: transform;
         }
 
         @keyframes jg-paper-float {
@@ -198,18 +190,14 @@ export default function MotionProvider({
           }
         }
 
-        /* --------------------------------
-           HERO ORBITS
-        -------------------------------- */
+        /* HERO ORBITS */
 
         .orbit-one {
           animation: jg-orbit-one 34s linear infinite;
-          will-change: transform;
         }
 
         .orbit-two {
           animation: jg-orbit-two 42s linear infinite;
-          will-change: transform;
         }
 
         @keyframes jg-orbit-one {
@@ -232,9 +220,7 @@ export default function MotionProvider({
           }
         }
 
-        /* --------------------------------
-           EDITORIAL GRAPHIC
-        -------------------------------- */
+        /* EDITORIAL GRAPHICS */
 
         .circle-one {
           animation: jg-circle-pulse 9s ease-in-out infinite;
@@ -257,9 +243,7 @@ export default function MotionProvider({
           }
         }
 
-        /* --------------------------------
-           REDUCED MOTION ACCESSIBILITY
-        -------------------------------- */
+        /* ACCESSIBILITY */
 
         @media (prefers-reduced-motion: reduce) {
           *,
