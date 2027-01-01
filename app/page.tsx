@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useMemo, useState } from "react";
@@ -10,7 +9,7 @@ const sections = [
     description:
       "Learn to develop clear, structured and persuasive legal writing, from your first essay to a research paper.",
     tags: ["Essays", "Research papers", "Case comments"],
-    href: "#academic-writing",
+    href: "/academic-writing",
     featured: true,
   },
   {
@@ -19,7 +18,7 @@ const sections = [
     description:
       "Understand legal citation styles, footnotes, referencing rules and how to cite legal authorities correctly.",
     tags: ["ILI", "OSCOLA", "Bluebook"],
-    href: "#citation",
+    href: "/citation-and-referencing",
   },
   {
     number: "03",
@@ -27,7 +26,7 @@ const sections = [
     description:
       "Build a research method, locate legal authorities and learn how to analyse judgments and legislation.",
     tags: ["Case law", "Legislation", "Methodology"],
-    href: "#research",
+    href: "/legal-research-hub",
   },
   {
     number: "04",
@@ -35,7 +34,7 @@ const sections = [
     description:
       "Understand the structure, language and practical purpose of commonly used legal documents.",
     tags: ["Legal notices", "Agreements", "Petitions"],
-    href: "#drafting",
+    href: "/professional-legal-drafting",
   },
   {
     number: "05",
@@ -43,15 +42,15 @@ const sections = [
     description:
       "Explore memorial writing, oral submissions, authorities and the essentials of moot court preparation.",
     tags: ["Memorials", "Oral arguments", "Preparation"],
-    href: "#moot-court",
+    href: "/moot-court",
   },
   {
     number: "06",
     title: "Learning Centre",
     description:
-      "Build your understanding of legal concepts, terminology and the skills behind effective legal work.",
-    tags: ["Legal glossary", "Study guides", "Skills"],
-    href: "#learning",
+      "Build your understanding through interactive exercises, simulations and practical assessments.",
+    tags: ["Practice tools", "Exercises", "Assessments"],
+    href: "/learning-centre",
   },
 ];
 
@@ -59,25 +58,25 @@ const tasks = [
   {
     title: "Write a legal essay",
     detail: "Understand structure, argument and academic tone.",
-    href: "#academic-writing",
+    href: "/academic-writing/legal-essays",
     number: "01",
   },
   {
     title: "Cite a court judgment",
     detail: "Learn citation formats and source verification.",
-    href: "#citation",
+    href: "/citation-and-referencing/practical-citation-exercises",
     number: "02",
   },
   {
     title: "Find relevant case law",
     detail: "Search for judgments and identify legal principles.",
-    href: "#research",
+    href: "/legal-research-hub/finding-and-evaluating-research-sources",
     number: "03",
   },
   {
     title: "Prepare a legal document",
     detail: "Explore drafting principles and document structures.",
-    href: "#drafting",
+    href: "/professional-legal-drafting/foundations-of-legal-drafting",
     number: "04",
   },
 ];
@@ -105,7 +104,7 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="brand" href="#" aria-label="JurisGuide home">
+        <a className="brand" href="/" aria-label="JurisGuide home">
           <span className="brand-mark">J</span>
           <span className="brand-name">
             juris<span>guide</span>
@@ -114,9 +113,9 @@ export default function Home() {
         </a>
 
         <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="#writing">Writing Guides</a>
-          <a href="#research">Research Hub</a>
-          <a href="#citation">Citation Centre</a>
+          <a href="/academic-writing">Writing Guides</a>
+          <a href="/legal-research-hub">Research Hub</a>
+          <a href="/citation-and-referencing">Citation Centre</a>
           <a href="#resources">Resources</a>
         </nav>
 
@@ -151,7 +150,7 @@ export default function Home() {
               <a className="button-primary" href="#explore">
                 Explore JurisGuide <span>↗</span>
               </a>
-              <a className="text-link" href="#beginner">
+              <a className="text-link" href="/academic-writing/understanding-legal-writing">
                 New to legal writing? <span>Start here →</span>
               </a>
             </div>
@@ -235,7 +234,10 @@ export default function Home() {
             and formal language.
           </p>
         </div>
-        <a href="#writing" className="beginner-link">
+        <a
+          href="/academic-writing/understanding-legal-writing"
+          className="beginner-link"
+        >
           Find your starting point <span>→</span>
         </a>
       </section>
@@ -296,6 +298,7 @@ export default function Home() {
             </div>
           )}
         </div>
+
         <div className="collection-footer">
           <span>MORE THAN A LIBRARY. A WAY TO LEARN THE WORK.</span>
           <span>01 — 06</span>
@@ -360,7 +363,10 @@ export default function Home() {
                 worth examining and an argument worth developing. Learn how
                 these pieces fit together.
               </p>
-              <a href="#research" className="text-link">
+              <a
+                href="/legal-research-hub/understanding-legal-research"
+                className="text-link"
+              >
                 Explore legal research <span>→</span>
               </a>
             </div>
@@ -371,20 +377,26 @@ export default function Home() {
               <span>THE READING LIST</span>
               <span>02 ITEMS</span>
             </div>
-            <a href="#academic-writing" className="reading-item">
+            <a
+              href="/academic-writing/legal-reasoning-and-analysis"
+              className="reading-item"
+            >
               <span className="reading-number">01</span>
               <div>
                 <small>WRITING FUNDAMENTALS</small>
                 <h3>Building a clear and persuasive legal argument</h3>
-                <span>COMING IN THE FIRST RELEASE ↗</span>
+                <span>EXPLORE TOPIC ↗</span>
               </div>
             </a>
-            <a href="#citation" className="reading-item">
+            <a
+              href="/citation-and-referencing/understanding-citations"
+              className="reading-item"
+            >
               <span className="reading-number">02</span>
               <div>
                 <small>CITATION BASICS</small>
                 <h3>Why legal citations are more than footnotes</h3>
-                <span>COMING IN THE FIRST RELEASE ↗</span>
+                <span>EXPLORE TOPIC ↗</span>
               </div>
             </a>
             <div className="editorial-aside-note">
@@ -438,7 +450,7 @@ export default function Home() {
       <footer className="site-footer" id="moot-court">
         <div className="footer-main">
           <div className="footer-brand">
-            <a className="brand footer-logo" href="#top">
+            <a className="brand footer-logo" href="/">
               <span className="brand-mark">J</span>
               <span className="brand-name">
                 juris<span>guide</span>
@@ -453,23 +465,23 @@ export default function Home() {
 
           <div className="footer-column">
             <h4>EXPLORE</h4>
-            <a href="#writing">Writing Guides</a>
-            <a href="#research">Research Hub</a>
-            <a href="#citation">Citation Centre</a>
+            <a href="/academic-writing">Writing Guides</a>
+            <a href="/legal-research-hub">Research Hub</a>
+            <a href="/citation-and-referencing">Citation Centre</a>
           </div>
 
           <div className="footer-column">
             <h4>PRACTICE</h4>
-            <a href="#drafting">Legal Drafting</a>
-            <a href="#moot-court">Moot Court</a>
-            <a href="#learning">Learning Centre</a>
+            <a href="/professional-legal-drafting">Legal Drafting</a>
+            <a href="/moot-court">Moot Court</a>
+            <a href="/learning-centre">Learning Centre</a>
           </div>
 
           <div className="footer-column">
             <h4>JURISGUIDE</h4>
-            <a href="#about">About the platform</a>
-            <a href="#editorial">Editorial approach</a>
-            <a href="#contact">Contact</a>
+            <a href="#top">About the platform</a>
+            <a href="#resources">Editorial approach</a>
+            <a href="mailto:contact@jurisguide.in">Contact</a>
           </div>
         </div>
 
