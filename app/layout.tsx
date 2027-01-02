@@ -3,16 +3,17 @@ import "./globals.css";
 import MotionProvider from "./components/MotionProvider";
 
 export const metadata: Metadata = {
-  title: "JurisGuide | Legal Writing & Research",
+  title: "JurisGuide | Academic Legal Writing & Research",
   description:
-    "A practical learning and research space for legal writing, legal research, citation and professional drafting.",
+    "A practical reference platform for academic legal writing, legal research, citation and referencing, and moot court resources.",
   applicationName: "JurisGuide",
   keywords: [
-    "Legal Writing",
+    "Academic Legal Writing",
     "Legal Research",
-    "Legal Citation",
-    "Legal Drafting",
+    "Citation and Referencing",
+    "Moot Court",
     "Law Students",
+    "Legal Education",
     "India",
   ],
 };
