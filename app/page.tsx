@@ -7,77 +7,34 @@ const sections = [
     number: "01",
     title: "Academic Legal Writing",
     description:
-      "Learn to develop clear, structured and persuasive legal writing, from your first essay to a research paper.",
+      "Practical references for legal essays, research papers, case comments and other forms of academic legal writing.",
     tags: ["Essays", "Research papers", "Case comments"],
     href: "/academic-writing",
     featured: true,
   },
   {
     number: "02",
-    title: "Citation Centre",
+    title: "Legal Research",
     description:
-      "Understand legal citation styles, footnotes, referencing rules and how to cite legal authorities correctly.",
-    tags: ["ILI", "OSCOLA", "Bluebook"],
-    href: "/citation-and-referencing",
-  },
-  {
-    number: "03",
-    title: "Legal Research Hub",
-    description:
-      "Build a research method, locate legal authorities and learn how to analyse judgments and legislation.",
+      "Explore legal research methods, source identification, case-law analysis and the use of legislation and legal authorities.",
     tags: ["Case law", "Legislation", "Methodology"],
     href: "/legal-research-hub",
   },
   {
-    number: "04",
-    title: "Professional Legal Drafting",
+    number: "03",
+    title: "Citation & Referencing",
     description:
-      "Understand the structure, language and practical purpose of commonly used legal documents.",
-    tags: ["Legal notices", "Agreements", "Petitions"],
-    href: "/professional-legal-drafting",
+      "Find guidance on legal citation styles, footnotes, referencing conventions and citing legal authorities accurately.",
+    tags: ["ILI", "OSCOLA", "Bluebook"],
+    href: "/citation-and-referencing",
   },
   {
-    number: "05",
-    title: "Moot Court",
+    number: "04",
+    title: "Moot Court Resources",
     description:
-      "Explore memorial writing, oral submissions, authorities and the essentials of moot court preparation.",
+      "Explore moot memorial structure, written submissions, oral arguments, legal authorities and competition preparation.",
     tags: ["Memorials", "Oral arguments", "Preparation"],
     href: "/moot-court",
-  },
-  {
-    number: "06",
-    title: "Learning Centre",
-    description:
-      "Build your understanding through interactive exercises, simulations and practical assessments.",
-    tags: ["Practice tools", "Exercises", "Assessments"],
-    href: "/learning-centre",
-  },
-];
-
-const tasks = [
-  {
-    title: "Write a legal essay",
-    detail: "Understand structure, argument and academic tone.",
-    href: "/academic-writing/legal-essays",
-    number: "01",
-  },
-  {
-    title: "Cite a court judgment",
-    detail: "Learn citation formats and source verification.",
-    href: "/citation-and-referencing/practical-citation-exercises",
-    number: "02",
-  },
-  {
-    title: "Find relevant case law",
-    detail: "Search for judgments and identify legal principles.",
-    href: "/legal-research-hub/finding-and-evaluating-research-sources",
-    number: "03",
-  },
-  {
-    title: "Prepare a legal document",
-    detail: "Explore drafting principles and document structures.",
-    href: "/professional-legal-drafting/foundations-of-legal-drafting",
-    number: "04",
   },
 ];
 
@@ -114,9 +71,9 @@ export default function Home() {
 
         <nav className="desktop-nav" aria-label="Main navigation">
           <a href="/academic-writing">Writing Guides</a>
-          <a href="/legal-research-hub">Research Hub</a>
-          <a href="/citation-and-referencing">Citation Centre</a>
-          <a href="#resources">Resources</a>
+          <a href="/legal-research-hub">Legal Research</a>
+          <a href="/citation-and-referencing">Citation & Referencing</a>
+          <a href="/moot-court">Moot Court</a>
         </nav>
 
         <a className="header-cta" href="#explore">
@@ -129,7 +86,7 @@ export default function Home() {
           <div className="hero-content">
             <div className="eyebrow">
               <span className="eyebrow-line" />
-              A BETTER WAY TO APPROACH LEGAL WORK
+              A REFERENCE FOR ACADEMIC LEGAL WORK
             </div>
 
             <h1>
@@ -141,20 +98,14 @@ export default function Home() {
             </h1>
 
             <p className="hero-description">
-              A practical learning and research space for the art of legal
-              writing. Understand the process, find the right resources and
-              build skills that go beyond the classroom.
+              A practical reference platform for academic legal writing,
+              research, citation and moot court work. Find clear guidance,
+              useful examples and resources to support your work.
             </p>
 
             <div className="hero-actions">
               <a className="button-primary" href="#explore">
                 Explore JurisGuide <span>↗</span>
-              </a>
-              <a
-                className="text-link"
-                href="/academic-writing/understanding-legal-writing"
-              >
-                New to legal writing? <span>Start here →</span>
               </a>
             </div>
 
@@ -219,13 +170,13 @@ export default function Home() {
 
             <div className="visual-caption">
               <span>01 / THE ART OF LEGAL WRITING</span>
-              <span>AN OPEN LEARNING SPACE</span>
+              <span>ACADEMIC LEGAL REFERENCE</span>
             </div>
           </div>
         </div>
 
         <div className="hero-bottom">
-          <span>EXPLORE WHAT YOU NEED</span>
+          <span>EXPLORE THE COLLECTION</span>
           <a href="#explore">SCROLL TO DISCOVER ↓</a>
         </div>
       </section>
@@ -241,8 +192,8 @@ export default function Home() {
             </h2>
           </div>
           <p>
-            Different tasks demand different skills. Explore focused
-            learning spaces designed around the work you want to do.
+            Explore four areas of academic legal work, each bringing together
+            practical guidance, useful references and relevant resources.
           </p>
         </div>
 
@@ -250,7 +201,7 @@ export default function Home() {
           <span>⌕</span>
           <input
             type="search"
-            placeholder="Find a topic, skill or resource..."
+            placeholder="Find a topic, format or resource..."
             value={search}
             onChange={(event) => setSearch(event.target.value)}
             aria-label="Search platform sections"
@@ -268,7 +219,7 @@ export default function Home() {
               }`}
             >
               <div className="card-topline">
-                <span>{section.number} / 06</span>
+                <span>{section.number} / 04</span>
                 <span className="card-arrow">↗</span>
               </div>
               <h3>{section.title}</h3>
@@ -288,163 +239,26 @@ export default function Home() {
         </div>
 
         <div className="collection-footer">
-          <span>MORE THAN A LIBRARY. A WAY TO LEARN THE WORK.</span>
-          <span>01 — 06</span>
+          <span>FOCUSED REFERENCES. PRACTICAL GUIDANCE.</span>
+          <span>01 — 04</span>
         </div>
       </section>
 
-      <section className="task-section" id="writing">
-        <div className="task-intro">
-          <span className="section-kicker">START WITH A TASK</span>
-          <h2>
-            What are you
-            <br />
-            trying to <em>do?</em>
-          </h2>
-          <p>
-            You don&apos;t always need to browse an entire subject. Sometimes you
-            just need to solve one specific problem.
-          </p>
-          <a className="text-link dark-link" href="#explore">
-            Browse all learning areas <span>→</span>
-          </a>
-        </div>
-
-        <div className="task-list">
-          {tasks.map((task) => (
-            <a href={task.href} className="task-item" key={task.number}>
-              <span className="task-number">{task.number}</span>
-              <div>
-                <h3>{task.title}</h3>
-                <p>{task.detail}</p>
-              </div>
-              <span className="task-arrow">↗</span>
-            </a>
-          ))}
-        </div>
-      </section>
-
-      <section className="editorial-section section-pad" id="resources">
-        <div className="editorial-label">
-          <span className="section-kicker">FROM THE EDITORIAL DESK</span>
-          <span>SELECTED READING / 001</span>
-        </div>
-
-        <div className="editorial-layout">
-          <div className="editorial-main">
-            <div className="editorial-art">
-              <div className="art-circle circle-one" />
-              <div className="art-circle circle-two" />
-              <div className="art-text">
-                <span>READ WITH INTENT</span>
-                <strong>Research</strong>
-                <i>is a process.</i>
-                <span>QUESTION · INVESTIGATE · ANALYSE</span>
-              </div>
-              <span className="art-index">JG / 001</span>
-            </div>
-            <div className="editorial-main-copy">
-              <span className="section-kicker">FEATURED TOPIC</span>
-              <h2>Good legal writing begins long before the first sentence.</h2>
-              <p>
-                Before you write, you need a question worth answering, sources
-                worth examining and an argument worth developing. Learn how
-                these pieces fit together.
-              </p>
-              <a
-                href="/legal-research-hub/understanding-legal-research"
-                className="text-link"
-              >
-                Explore legal research <span>→</span>
-              </a>
-            </div>
-          </div>
-
-          <aside className="editorial-aside">
-            <div className="aside-heading">
-              <span>THE READING LIST</span>
-              <span>02 ITEMS</span>
-            </div>
-            <a
-              href="/academic-writing/legal-reasoning-and-analysis"
-              className="reading-item"
-            >
-              <span className="reading-number">01</span>
-              <div>
-                <small>WRITING FUNDAMENTALS</small>
-                <h3>Building a clear and persuasive legal argument</h3>
-                <span>EXPLORE TOPIC ↗</span>
-              </div>
-            </a>
-            <a
-              href="/citation-and-referencing/understanding-citations"
-              className="reading-item"
-            >
-              <span className="reading-number">02</span>
-              <div>
-                <small>CITATION BASICS</small>
-                <h3>Why legal citations are more than footnotes</h3>
-                <span>EXPLORE TOPIC ↗</span>
-              </div>
-            </a>
-            <div className="editorial-aside-note">
-              Carefully developed resources, supported by relevant sources
-              and editorial review.
-            </div>
-          </aside>
-        </div>
-      </section>
-
-      <section className="principles-section" id="research">
-        <div className="principles-heading">
-          <span className="section-kicker">THE JURISGUIDE APPROACH</span>
-          <h2>
-            Learn the method.
-            <br />
-            <em>Not just the format.</em>
-          </h2>
-        </div>
-        <div className="principles-grid">
-          <div>
-            <span>01</span>
-            <h3>Understand</h3>
-            <p>
-              Learn why a document or method exists before learning its
-              structure.
-            </p>
-          </div>
-          <div>
-            <span>02</span>
-            <h3>Examine</h3>
-            <p>
-              Study examples, legal sources and the reasoning behind good
-              work.
-            </p>
-          </div>
-          <div>
-            <span>03</span>
-            <h3>Apply</h3>
-            <p>
-              Use practical guidance, model documents and tools to develop
-              your skills.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="closing-section" id="citation">
-        <span className="section-kicker">A MORE THOUGHTFUL WAY TO LEARN</span>
+      <section className="closing-section" id="closing">
+        <span className="section-kicker">
+          A REFERENCE FOR ACADEMIC LEGAL WORK
+        </span>
         <h2>
           The law is complex.
           <br />
-          <em>Your learning space shouldn&apos;t be.</em>
+          <em>Finding the right guidance shouldn't be.</em>
         </h2>
         <a className="button-light" href="#explore">
-          Find your way around <span>↗</span>
+          Explore JurisGuide <span>↗</span>
         </a>
       </section>
 
-      <footer className="site-footer" id="moot-court">
+      <footer className="site-footer">
         <div className="footer-main">
           <div className="footer-brand">
             <a className="brand footer-logo" href="/">
@@ -455,36 +269,29 @@ export default function Home() {
               </span>
             </a>
             <p>
-              A learning and research space for developing better legal
-              writing, research and practical skills.
+              A reference platform for academic legal writing, research,
+              citation and moot court resources.
             </p>
           </div>
 
           <div className="footer-column">
             <h4>EXPLORE</h4>
-            <a href="/academic-writing">Writing Guides</a>
-            <a href="/legal-research-hub">Research Hub</a>
-            <a href="/citation-and-referencing">Citation Centre</a>
-          </div>
-
-          <div className="footer-column">
-            <h4>PRACTICE</h4>
-            <a href="/professional-legal-drafting">Legal Drafting</a>
-            <a href="/moot-court">Moot Court</a>
-            <a href="/learning-centre">Learning Centre</a>
+            <a href="/academic-writing">Academic Legal Writing</a>
+            <a href="/legal-research-hub">Legal Research</a>
+            <a href="/citation-and-referencing">Citation & Referencing</a>
+            <a href="/moot-court">Moot Court Resources</a>
           </div>
 
           <div className="footer-column">
             <h4>JURISGUIDE</h4>
             <a href="#top">About the platform</a>
-            <a href="#resources">Editorial approach</a>
             <a href="mailto:contact@jurisguide.in">Contact</a>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <span>© 2026 JURISGUIDE. WORKING NAME.</span>
-          <span>INDEPENDENT LEARNING. THOUGHTFUL RESEARCH.</span>
+          <span>© 2027 JURISGUIDE.</span>
+          <span>ACADEMIC LEGAL WRITING. THOUGHTFUL RESEARCH.</span>
           <a href="#top">BACK TO TOP ↑</a>
         </div>
       </footer>
