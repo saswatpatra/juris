@@ -251,7 +251,7 @@ export default function Home() {
         <h2>
           The law is complex.
           <br />
-          <em>Finding the right guidance shouldn't be.</em>
+          <em>Finding the right guidance shouldn&apos;t be.</em>
         </h2>
         <a className="button-light" href="#explore">
           Explore JurisGuide <span>↗</span>
