@@ -188,6 +188,7 @@ input {
 }
 
 .hero h1 em,
+.section-heading h2 em,
 .closing-section h2 em {
   color: var(--gold-light);
   font-weight: 400;
