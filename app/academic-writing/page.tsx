@@ -93,54 +93,6 @@ export default function AcademicWritingPage() {
         </div>
       </section>
 
-      <section
-        id="learning-path"
-        className="border-y border-[#172b3a]/10 bg-[#ebe7dc]"
-      >
-        <div className="mx-auto max-w-7xl px-6 py-14">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-[#9b8050]">
-            Your learning journey
-          </p>
-          <h2 className="font-serif text-3xl md:text-4xl">
-            Build the foundations first.
-          </h2>
-          <p className="mt-4 max-w-2xl leading-7 text-[#53636d]">
-            Academic legal writing is not just about following a format. It
-            requires understanding the law, developing an argument and
-            supporting your conclusions with reliable sources.
-          </p>
-
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
-            <div className="border-t-2 border-[#b69a65] pt-5">
-              <span className="text-sm text-[#9b8050]">STAGE 01</span>
-              <h3 className="mt-3 font-serif text-2xl">Understand</h3>
-              <p className="mt-3 leading-7 text-[#53636d]">
-                Learn the principles, purpose and expectations of academic
-                legal writing.
-              </p>
-            </div>
-
-            <div className="border-t-2 border-[#b69a65] pt-5">
-              <span className="text-sm text-[#9b8050]">STAGE 02</span>
-              <h3 className="mt-3 font-serif text-2xl">Develop</h3>
-              <p className="mt-3 leading-7 text-[#53636d]">
-                Practise research, legal reasoning, argument development and
-                academic structure.
-              </p>
-            </div>
-
-            <div className="border-t-2 border-[#b69a65] pt-5">
-              <span className="text-sm text-[#9b8050]">STAGE 03</span>
-              <h3 className="mt-3 font-serif text-2xl">Apply</h3>
-              <p className="mt-3 leading-7 text-[#53636d]">
-                Use what you have learned to prepare complete academic legal
-                documents.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section id="formats" className="mx-auto max-w-7xl px-6 py-16">
         <div className="mb-10">
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-[#9b8050]">
