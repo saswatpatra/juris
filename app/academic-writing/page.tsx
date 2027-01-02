@@ -93,67 +93,52 @@ export default function AcademicWritingPage() {
         </div>
       </section>
 
-      <section id="formats" className="mx-auto max-w-7xl px-6 py-16">
-        <div className="mb-10">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-[#9b8050]">
-            Explore the formats
-          </p>
-          <h2 className="font-serif text-3xl md:text-4xl">
-            What do you want to write?
-          </h2>
-          <p className="mt-4 max-w-2xl leading-7 text-[#53636d]">
-            Different forms of academic legal writing have different purposes,
-            structures and expectations. Start by understanding the format you
-            need.
-          </p>
-        </div>
+      <section id="formats" className="bg-[#eeeae0] px-6 py-16">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-[#9b8050]">
+              Explore the formats
+            </p>
+            <h2 className="font-serif text-3xl md:text-4xl">
+              What do you want to write?
+            </h2>
+            <p className="mt-4 max-w-2xl leading-7 text-[#53636d]">
+              Different forms of academic legal writing have different purposes,
+              structures and expectations. Start by understanding the format you
+              need.
+            </p>
+          </div>
 
-        <div className="grid gap-5 md:grid-cols-2">
-          {writingFormats.map((format) => (
-            <article
-              key={format.number}
-              className="border border-[#172b3a]/15 bg-[#fbf9f4] p-7"
-            >
-              <span className="font-serif text-3xl text-[#b69a65]">
-                {format.number}
-              </span>
-
-              <h3 className="mt-5 font-serif text-2xl">{format.title}</h3>
-              <p className="mt-3 leading-7 text-[#53636d]">
-                {format.description}
-              </p>
-
-              <ul className="mt-5 space-y-2 text-sm text-[#53636d]">
-                {format.topics.map((topic) => (
-                  <li key={topic}>• {topic}</li>
-                ))}
-              </ul>
-
-              <Link
-                href={format.href}
-                className="mt-6 inline-block border-b border-[#9b8050] pb-1 text-sm font-semibold hover:text-[#9b8050]"
+          <div className="grid gap-5 md:grid-cols-2">
+            {writingFormats.map((format) => (
+              <article
+                key={format.number}
+                className="border border-[#172b3a]/15 bg-[#fbf9f4] p-7"
               >
-                Explore this format →
-              </Link>
-            </article>
-          ))}
-        </div>
-      </section>
+                <span className="font-serif text-3xl text-[#b69a65]">
+                  {format.number}
+                </span>
 
-      <section className="mx-auto max-w-7xl px-6 py-16">
-        <div className="max-w-3xl">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-[#9b8050]">
-            A note before you begin
-          </p>
-          <h2 className="font-serif text-3xl">
-            Good legal writing is more than good language.
-          </h2>
-          <p className="mt-5 leading-8 text-[#53636d]">
-            A well-written legal paper does not simply describe statutes,
-            judgments or academic opinions. It examines them, connects them
-            to a question and develops a reasoned position. That is the
-            central skill this learning area aims to develop.
-          </p>
+                <h3 className="mt-5 font-serif text-2xl">{format.title}</h3>
+                <p className="mt-3 leading-7 text-[#53636d]">
+                  {format.description}
+                </p>
+
+                <ul className="mt-5 space-y-2 text-sm text-[#53636d]">
+                  {format.topics.map((topic) => (
+                    <li key={topic}>• {topic}</li>
+                  ))}
+                </ul>
+
+                <Link
+                  href={format.href}
+                  className="mt-6 inline-block border-b border-[#9b8050] pb-1 text-sm font-semibold hover:text-[#9b8050]"
+                >
+                  Explore this format →
+                </Link>
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 
