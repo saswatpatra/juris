@@ -3,7 +3,7 @@ import Link from "next/link";
 export const metadata = {
   title: "Academic Legal Writing | JurisGuide",
   description:
-    "Learn how to plan, research, structure and write academic legal work.",
+    "A practical reference to academic legal writing, including legal essays, research papers, case comments and literature reviews.",
 };
 
 const writingFormats = [
@@ -71,33 +71,23 @@ export default function AcademicWritingPage() {
         </div>
 
         <div className="max-w-4xl">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-[#9b8050]">
-            Learning area 01
-          </p>
-
           <h1 className="font-serif text-5xl leading-tight md:text-6xl">
             Academic Legal Writing
           </h1>
 
           <p className="mt-6 max-w-3xl text-lg leading-8 text-[#53636d]">
-            Learn how to think, research and communicate legal ideas through
-            structured academic writing. From your first legal essay to
-            independent research, build the skills to produce clear,
-            reasoned and well-supported work.
+            A practical reference to the forms and conventions of academic
+            legal writing. Explore guidance on legal essays, research papers,
+            case comments and literature reviews, with clear explanations of
+            their structure, essential components and academic expectations.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="#learning-path"
+              href="#formats"
               className="bg-[#172b3a] px-6 py-3 text-sm font-medium text-white hover:bg-[#263f50]"
             >
-              Start learning
-            </a>
-            <a
-              href="#formats"
-              className="border border-[#172b3a]/30 px-6 py-3 text-sm font-medium hover:bg-white/60"
-            >
-              Explore writing formats
+              Explore Writing Formats
             </a>
           </div>
         </div>
